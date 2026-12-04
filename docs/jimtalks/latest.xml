@@ -12,7 +12,7 @@
 	<atom:link href="https://jimtalks.co.uk/feed/" rel="self" type="application/rss+xml" />
 	<link>https://jimtalks.co.uk</link>
 	<description>Building trusted data foundations that make AI and agents work securely &#124; AI &#38; Agent Governance &#124; Microsoft Purview</description>
-	<lastBuildDate>Wed, 02 Dec 2026 16:56:42 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 04 Dec 2026 08:39:27 +0000</lastBuildDate>
 	<language>en-GB</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,444 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">256663161</site>	<item>
+		<title>🚨 Microsoft Purview Roadmap 582559: Stop Copilot Cowork Using Sensitive Information &#8211; Even Without Sensitivity Labels</title>
+		<link>https://jimtalks.co.uk/2026/12/04/%f0%9f%9a%a8microsoft-purview-roadmap-582559-stop-copilot-cowork-using-sensitive-information-even-without-sensitivity-labels/</link>
+					<comments>https://jimtalks.co.uk/2026/12/04/%f0%9f%9a%a8microsoft-purview-roadmap-582559-stop-copilot-cowork-using-sensitive-information-even-without-sensitivity-labels/#respond</comments>
+		
+		<dc:creator><![CDATA[JimTalksGovernance]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 08:35:09 +0000</pubDate>
+				<category><![CDATA[Microsoft]]></category>
+		<guid isPermaLink="false">https://jimtalks.co.uk/?p=466</guid>
+
+					<description><![CDATA[What if you could stop Microsoft Copilot Cowork from using sensitive information without relying on users to apply sensitivity labels first? That&#8217;s exactly what Microsoft is working towards with Microsoft 365 Roadmap ID 582559. This update introduces a new capability within Microsoft Purview Data Loss Prevention (DLP), allowing administrators to use Sensitive Information Types (SITs) [&#8230;]]]></description>
+										<content:encoded><![CDATA[
+<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/12/04/%f0%9f%9a%a8microsoft-purview-roadmap-582559-stop-copilot-cowork-using-sensitive-information-even-without-sensitivity-labels/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-1 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" fetchpriority="high" decoding="async" width="1024" height="576" data-attachment-id="467" data-permalink="https://jimtalks.co.uk/2026/12/04/%f0%9f%9a%a8microsoft-purview-roadmap-582559-stop-copilot-cowork-using-sensitive-information-even-without-sensitivity-labels/copilot-data-protection-flow/" data-orig-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Copilot-Data-Protection-Flow.png?fit=1672%2C941&amp;ssl=1" data-orig-size="1672,941" data-comments-opened="1" data-image-title="Copilot Data Protection Flow" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Copilot-Data-Protection-Flow.png?fit=1024%2C576&amp;ssl=1" data-id="467" src="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Copilot-Data-Protection-Flow.png?resize=1024%2C576&#038;ssl=1" alt="" class="wp-image-467" srcset="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Copilot-Data-Protection-Flow.png?resize=1024%2C576&amp;ssl=1 1024w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Copilot-Data-Protection-Flow.png?resize=300%2C169&amp;ssl=1 300w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Copilot-Data-Protection-Flow.png?resize=768%2C432&amp;ssl=1 768w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Copilot-Data-Protection-Flow.png?resize=1536%2C864&amp;ssl=1 1536w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Copilot-Data-Protection-Flow.png?w=1672&amp;ssl=1 1672w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
+</figure>
+
+
+
+<p class="wp-block-paragraph"><strong>What if you could stop Microsoft Copilot Cowork from using sensitive information without relying on users to apply sensitivity labels first?</strong></p>
+
+
+
+<p class="wp-block-paragraph">That&#8217;s exactly what Microsoft is working towards with Microsoft 365 Roadmap ID <strong>582559</strong>.</p>
+
+
+
+<p class="wp-block-paragraph">This update introduces a new capability within Microsoft Purview Data Loss Prevention (DLP), allowing administrators to use Sensitive Information Types (SITs) to prevent Copilot Cowork from grounding its responses on files and emails containing sensitive information.</p>
+
+
+
+<p class="wp-block-paragraph">And importantly, this can apply even when those files and emails haven&#8217;t been assigned a sensitivity label.</p>
+
+
+
+<p class="wp-block-paragraph">For organisations investing in AI governance, this is an interesting development.</p>
+
+
+
+<p class="wp-block-paragraph">Let&#8217;s look at what&#8217;s changing, why it matters and what administrators should consider.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>What is changing?</strong></p>
+
+
+
+<p class="wp-block-paragraph">Microsoft is extending Purview DLP controls for Microsoft Cowork.</p>
+
+
+
+<p class="wp-block-paragraph">Administrators will be able to create a DLP policy using the following condition:</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Content contains sensitive information types</strong></p>
+
+
+
+<p class="wp-block-paragraph">They can then configure the action:</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Restrict Copilot from processing content</strong></p>
+
+
+
+<p class="wp-block-paragraph">The policy identifies content that has already been classified as containing matching Sensitive Information Types and prevents Cowork from using that content as a grounding source.</p>
+
+
+
+<p class="wp-block-paragraph">Examples of sensitive information might include:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Credit card numbers.</li>
+
+
+
+<li>Passport numbers.</li>
+
+
+
+<li>National identification numbers.</li>
+
+
+
+<li>Financial information.</li>
+
+
+
+<li>Personally identifiable information.</li>
+
+
+
+<li>Custom sensitive information types created by your organisation.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">The important distinction is that this is based on the detection of sensitive information types, rather than requiring a sensitivity label to be present.</p>
+
+
+
+<p class="wp-block-paragraph">That gives organisations another way to protect information that may have been missed by their labelling processes.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>Why does this matter?</strong></p>
+
+
+
+<p class="wp-block-paragraph"><strong>1. Less reliance on users applying labels</strong></p>
+
+
+
+<p class="wp-block-paragraph">Sensitivity labels are an important part of an organisation&#8217;s information protection strategy.</p>
+
+
+
+<p class="wp-block-paragraph">However, they rely on classification being applied correctly.</p>
+
+
+
+<p class="wp-block-paragraph">Users might forget to apply a label, misunderstand which label to use, or simply create content that hasn&#8217;t yet been classified.</p>
+
+
+
+<p class="wp-block-paragraph">Using Sensitive Information Types provides another layer of protection.</p>
+
+
+
+<p class="wp-block-paragraph">If the content has already been classified as containing a matching sensitive information type, the DLP policy can prevent Cowork from using it.</p>
+
+
+
+<p class="wp-block-paragraph">This is particularly valuable for organisations with large amounts of legacy information.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>2. Protect information based on what it contains</strong></p>
+
+
+
+<p class="wp-block-paragraph">Think about a SharePoint document library containing thousands of documents.</p>
+
+
+
+<p class="wp-block-paragraph">Some documents might be labelled Confidential, while others might have no sensitivity label at all.</p>
+
+
+
+<p class="wp-block-paragraph">However, those unlabelled documents could still contain sensitive customer information, financial details or personal data.</p>
+
+
+
+<p class="wp-block-paragraph">With this capability, organisations can use the actual content classification to determine whether Cowork should be allowed to use the information.</p>
+
+
+
+<p class="wp-block-paragraph">This moves the conversation beyond simply asking:</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;Has somebody labelled this document?&#8221;</p>
+
+
+
+<p class="wp-block-paragraph">Instead, we can ask:</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;Does this document contain information that we don&#8217;t want AI to process?&#8221;</p>
+
+
+
+<p class="wp-block-paragraph"><strong>3. Strengthen your AI governance strategy</strong></p>
+
+
+
+<p class="wp-block-paragraph">As organisations introduce more AI capabilities, the amount of information available to those experiences increases.</p>
+
+
+
+<p class="wp-block-paragraph">The challenge is ensuring that sensitive information is not used inappropriately.</p>
+
+
+
+<p class="wp-block-paragraph">This capability provides another control within the wider AI governance framework.</p>
+
+
+
+<p class="wp-block-paragraph">It complements existing controls such as:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Sensitivity labels.</li>
+
+
+
+<li>Microsoft Purview DLP.</li>
+
+
+
+<li>Information Protection.</li>
+
+
+
+<li>SharePoint permissions.</li>
+
+
+
+<li>Data classification.</li>
+
+
+
+<li>Microsoft 365 Copilot governance.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">It is important to remember that these controls serve different purposes. DLP restricting Cowork&#8217;s grounding does not replace access permissions or remove the underlying information.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>What does this look like in practice?</strong></p>
+
+
+
+<p class="wp-block-paragraph">Imagine an organisation has a SharePoint document containing customer financial information.</p>
+
+
+
+<p class="wp-block-paragraph">The document has not been assigned a Confidential sensitivity label, but Microsoft Purview has already classified its contents using a Sensitive Information Type.</p>
+
+
+
+<p class="wp-block-paragraph">An employee asks Copilot Cowork to prepare a report using information from across the organisation.</p>
+
+
+
+<p class="wp-block-paragraph">With the new DLP capability configured:</p>
+
+
+
+<ol start="1" class="wp-block-list">
+<li>Cowork attempts to identify relevant information.</li>
+
+
+
+<li>Purview DLP evaluates the content against the configured Sensitive Information Types.</li>
+
+
+
+<li>The policy identifies matching sensitive content.</li>
+
+
+
+<li>Cowork is prevented from using that content as a grounding source.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">The user can still have permission to access the original document.</p>
+
+
+
+<p class="wp-block-paragraph">The policy does not change the user&#8217;s underlying access rights or remove the document from search.</p>
+
+
+
+<p class="wp-block-paragraph">It specifically restricts Cowork from processing that content as a source for its responses.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>What should administrators do?</strong></p>
+
+
+
+<p class="wp-block-paragraph">Although this feature is still in development, I would start thinking about the following areas.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>1. Review your Sensitive Information Types</strong></p>
+
+
+
+<p class="wp-block-paragraph">Understand which built-in and custom SITs are relevant to your organisation.</p>
+
+
+
+<p class="wp-block-paragraph">Don&#8217;t simply enable every available SIT. Identify the information that genuinely needs additional protection.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>2. Review your existing classification coverage</strong></p>
+
+
+
+<p class="wp-block-paragraph">Understand how much of your SharePoint, OneDrive and other relevant content has already been classified.</p>
+
+
+
+<p class="wp-block-paragraph">Remember, this feature relies on content having been classified with matching SITs.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>3. Identify high-risk information</strong></p>
+
+
+
+<p class="wp-block-paragraph">Consider customer information, financial records, HR information, legal documents and other sensitive business data.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>4. Build your Copilot DLP strategy</strong></p>
+
+
+
+<p class="wp-block-paragraph">Consider where sensitivity-label-based controls are appropriate and where content-based SIT controls provide additional protection.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>5. Test before enforcing</strong></p>
+
+
+
+<p class="wp-block-paragraph">Use a controlled pilot to understand which content is excluded and whether the policy affects legitimate business scenarios.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph"><strong><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f4a1.png" alt="💡" class="wp-smiley" style="height: 1em; max-height: 1em;" /> The Jim Talks takeaway</strong></p>
+
+
+
+<p class="wp-block-paragraph">This is a feature I particularly welcome because it addresses one of the challenges organisations face when introducing AI: <strong>not all sensitive information is labelled correctly.</strong></p>
+
+
+
+<p class="wp-block-paragraph">Sensitivity labels remain fundamental to Microsoft Purview, but they shouldn&#8217;t be the only mechanism organisations rely on to protect information.</p>
+
+
+
+<p class="wp-block-paragraph">Combining sensitivity labels with Sensitive Information Types and DLP gives organisations more flexibility to decide what AI experiences can process.</p>
+
+
+
+<p class="wp-block-paragraph">My wider AI governance principle remains:</p>
+
+
+
+<p class="wp-block-paragraph"><strong>DATA → IDENTITY → AGENT → TOOLS → ACTION → OUTCOME</strong></p>
+
+
+
+<p class="wp-block-paragraph">Before allowing an AI agent to use information, organisations need to understand what that information contains, who can access it and what the agent is permitted to do with it.</p>
+
+
+
+<p class="wp-block-paragraph">This roadmap update strengthens the DATA part of that equation.</p>
+
+
+
+<p class="wp-block-paragraph">And that&#8217;s exactly where good AI governance should start.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Microsoft roadmap details</strong></p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Roadmap ID:</strong> 582559</li>
+
+
+
+<li><strong>Product:</strong> Microsoft Purview</li>
+
+
+
+<li><strong>Capability:</strong> Data Loss Prevention</li>
+
+
+
+<li><strong>Status:</strong> In development</li>
+
+
+
+<li><strong>Preview availability:</strong> January 2027</li>
+
+
+
+<li><strong>Targeted rollout:</strong> January 2027</li>
+
+
+
+<li><strong>Scope:</strong> Microsoft Cowork</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Release dates are Microsoft&#8217;s current estimates and may change.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://www.microsoft.com/microsoft-365/roadmap?id=582559">View Microsoft 365 Roadmap ID 582559</a></p>
+
+
+
+<p class="wp-block-paragraph"><em>What do you think? Should organisations rely on sensitivity labels alone, or should content-based classification become an essential part of every AI governance strategy?</em></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://jimtalks.co.uk/2026/12/04/%f0%9f%9a%a8microsoft-purview-roadmap-582559-stop-copilot-cowork-using-sensitive-information-even-without-sensitivity-labels/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">466</post-id>	</item>
+		<item>
 		<title>🚨 Microsoft Power Platform Roadmap 581784: Export Monitor Metrics Through an API or PAC CLI</title>
 		<link>https://jimtalks.co.uk/2026/12/02/%f0%9f%9a%a8-microsoft-power-platform-roadmap-581784-export-monitor-metrics-through-an-api-or-pac-cli/</link>
 					<comments>https://jimtalks.co.uk/2026/12/02/%f0%9f%9a%a8-microsoft-power-platform-roadmap-581784-export-monitor-metrics-through-an-api-or-pac-cli/#respond</comments>
@@ -39,8 +477,8 @@
 
 					<description><![CDATA[Power Platform monitoring is becoming more flexible &#8211; and that could be a significant improvement for organisations looking to build a more joined-up view of their environments, applications, flows and agents. Microsoft 365 Roadmap ID 581784 introduces the ability for tenant administrators to export Monitor metrics from the Power Platform admin centre or Microsoft admin [&#8230;]]]></description>
 										<content:encoded><![CDATA[
-<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/12/02/%f0%9f%9a%a8-microsoft-power-platform-roadmap-581784-export-monitor-metrics-through-an-api-or-pac-cli/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-1 is-layout-flex wp-block-gallery-is-layout-flex">
-<figure class="wp-block-image size-large"><img data-recalc-dims="1" fetchpriority="high" decoding="async" width="1024" height="576" data-attachment-id="464" data-permalink="https://jimtalks.co.uk/2026/12/02/%f0%9f%9a%a8-microsoft-power-platform-roadmap-581784-export-monitor-metrics-through-an-api-or-pac-cli/power-platform-monitoring-export-pipeline/" data-orig-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Power-Platform-Monitoring-Export-Pipeline.png?fit=1672%2C941&amp;ssl=1" data-orig-size="1672,941" data-comments-opened="1" data-image-title="Power Platform Monitoring Export Pipeline" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Power-Platform-Monitoring-Export-Pipeline.png?fit=1024%2C576&amp;ssl=1" data-id="464" src="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Power-Platform-Monitoring-Export-Pipeline.png?resize=1024%2C576&#038;ssl=1" alt="" class="wp-image-464" srcset="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Power-Platform-Monitoring-Export-Pipeline.png?resize=1024%2C576&amp;ssl=1 1024w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Power-Platform-Monitoring-Export-Pipeline.png?resize=300%2C169&amp;ssl=1 300w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Power-Platform-Monitoring-Export-Pipeline.png?resize=768%2C432&amp;ssl=1 768w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Power-Platform-Monitoring-Export-Pipeline.png?resize=1536%2C864&amp;ssl=1 1536w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Power-Platform-Monitoring-Export-Pipeline.png?w=1672&amp;ssl=1 1672w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
+<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/12/02/%f0%9f%9a%a8-microsoft-power-platform-roadmap-581784-export-monitor-metrics-through-an-api-or-pac-cli/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-2 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" decoding="async" width="1024" height="576" data-attachment-id="464" data-permalink="https://jimtalks.co.uk/2026/12/02/%f0%9f%9a%a8-microsoft-power-platform-roadmap-581784-export-monitor-metrics-through-an-api-or-pac-cli/power-platform-monitoring-export-pipeline/" data-orig-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Power-Platform-Monitoring-Export-Pipeline.png?fit=1672%2C941&amp;ssl=1" data-orig-size="1672,941" data-comments-opened="1" data-image-title="Power Platform Monitoring Export Pipeline" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Power-Platform-Monitoring-Export-Pipeline.png?fit=1024%2C576&amp;ssl=1" data-id="464" src="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Power-Platform-Monitoring-Export-Pipeline.png?resize=1024%2C576&#038;ssl=1" alt="" class="wp-image-464" srcset="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Power-Platform-Monitoring-Export-Pipeline.png?resize=1024%2C576&amp;ssl=1 1024w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Power-Platform-Monitoring-Export-Pipeline.png?resize=300%2C169&amp;ssl=1 300w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Power-Platform-Monitoring-Export-Pipeline.png?resize=768%2C432&amp;ssl=1 768w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Power-Platform-Monitoring-Export-Pipeline.png?resize=1536%2C864&amp;ssl=1 1536w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Power-Platform-Monitoring-Export-Pipeline.png?w=1672&amp;ssl=1 1672w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
 </figure>
 
 
@@ -405,7 +843,7 @@
 
 					<description><![CDATA[Microsoft Purview Roadmap ID: 581739 We spend a lot of time talking about protecting documents, emails and SharePoint sites with Microsoft Purview sensitivity labels. But what happens when that information is discussed in a Teams meeting? A meeting might be labelled Confidential, yet the recording, transcript and meeting notes become separate files stored in SharePoint [&#8230;]]]></description>
 										<content:encoded><![CDATA[
-<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/11/24/your-teams-meeting-is-labelled-are-its-recordings-and-notes/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-2 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/11/24/your-teams-meeting-is-labelled-are-its-recordings-and-notes/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-3 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-large"><img data-recalc-dims="1" decoding="async" width="1024" height="683" data-attachment-id="461" data-permalink="https://jimtalks.co.uk/2026/11/24/your-teams-meeting-is-labelled-are-its-recordings-and-notes/protection-follows-meeting-information/" data-orig-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Protection-Follows-Meeting-Information.png?fit=1536%2C1024&amp;ssl=1" data-orig-size="1536,1024" data-comments-opened="1" data-image-title="Protection Follows Meeting Information" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Protection-Follows-Meeting-Information.png?fit=1024%2C683&amp;ssl=1" data-id="461" src="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Protection-Follows-Meeting-Information.png?resize=1024%2C683&#038;ssl=1" alt="" class="wp-image-461" srcset="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Protection-Follows-Meeting-Information.png?resize=1024%2C683&amp;ssl=1 1024w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Protection-Follows-Meeting-Information.png?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Protection-Follows-Meeting-Information.png?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Protection-Follows-Meeting-Information.png?w=1536&amp;ssl=1 1536w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
 </figure>
 
@@ -653,8 +1091,8 @@
 
 					<description><![CDATA[AI agents are moving beyond answering questions. They&#8217;re searching SharePoint, summarising documents, retrieving customer information, interacting with business applications, calling APIs and, increasingly, taking actions on behalf of employees. That creates a very different data governance challenge. A traditional application might allow an employee to open a document. An AI agent could potentially retrieve information [&#8230;]]]></description>
 										<content:encoded><![CDATA[
-<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/11/16/%f0%9f%94%a5-5-microsoft-purview-controls-every-organisation-should-review-before-deploying-ai-agents/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-3 is-layout-flex wp-block-gallery-is-layout-flex">
-<figure class="wp-block-image size-large"><img data-recalc-dims="1" decoding="async" width="1024" height="576" data-attachment-id="450" data-permalink="https://jimtalks.co.uk/2026/11/16/%f0%9f%94%a5-5-microsoft-purview-controls-every-organisation-should-review-before-deploying-ai-agents/ai-governance-and-security-ecosystem/" data-orig-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/AI-Governance-and-Security-Ecosystem.png?fit=1672%2C941&amp;ssl=1" data-orig-size="1672,941" data-comments-opened="1" data-image-title="AI Governance and Security Ecosystem" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/AI-Governance-and-Security-Ecosystem.png?fit=1024%2C576&amp;ssl=1" data-id="450" src="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/AI-Governance-and-Security-Ecosystem-1024x576.png?resize=1024%2C576&#038;ssl=1" alt="" class="wp-image-450" srcset="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/AI-Governance-and-Security-Ecosystem.png?resize=1024%2C576&amp;ssl=1 1024w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/AI-Governance-and-Security-Ecosystem.png?resize=300%2C169&amp;ssl=1 300w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/AI-Governance-and-Security-Ecosystem.png?resize=768%2C432&amp;ssl=1 768w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/AI-Governance-and-Security-Ecosystem.png?resize=1536%2C864&amp;ssl=1 1536w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/AI-Governance-and-Security-Ecosystem.png?w=1672&amp;ssl=1 1672w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
+<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/11/16/%f0%9f%94%a5-5-microsoft-purview-controls-every-organisation-should-review-before-deploying-ai-agents/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-4 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="576" data-attachment-id="450" data-permalink="https://jimtalks.co.uk/2026/11/16/%f0%9f%94%a5-5-microsoft-purview-controls-every-organisation-should-review-before-deploying-ai-agents/ai-governance-and-security-ecosystem/" data-orig-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/AI-Governance-and-Security-Ecosystem.png?fit=1672%2C941&amp;ssl=1" data-orig-size="1672,941" data-comments-opened="1" data-image-title="AI Governance and Security Ecosystem" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/AI-Governance-and-Security-Ecosystem.png?fit=1024%2C576&amp;ssl=1" data-id="450" src="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/AI-Governance-and-Security-Ecosystem-1024x576.png?resize=1024%2C576&#038;ssl=1" alt="" class="wp-image-450" srcset="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/AI-Governance-and-Security-Ecosystem.png?resize=1024%2C576&amp;ssl=1 1024w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/AI-Governance-and-Security-Ecosystem.png?resize=300%2C169&amp;ssl=1 300w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/AI-Governance-and-Security-Ecosystem.png?resize=768%2C432&amp;ssl=1 768w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/AI-Governance-and-Security-Ecosystem.png?resize=1536%2C864&amp;ssl=1 1536w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/AI-Governance-and-Security-Ecosystem.png?w=1672&amp;ssl=1 1672w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
 </figure>
 
 
@@ -1243,7 +1681,7 @@
 
 					<description><![CDATA[If you manage Microsoft 365, particularly SharePoint Online and OneDrive, you&#8217;ll probably be familiar with the storage challenges that come with document version history. Versioning is incredibly useful. It allows users to recover previous versions of documents, investigate changes and restore content when something goes wrong. But there&#8217;s another side to it. In organisations with [&#8230;]]]></description>
 										<content:encoded><![CDATA[
-<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/11/06/%f0%9f%9a%a8-microsoft-purview-roadmap-575284-retention-doesnt-have-to-mean-keeping-every-file-version-forever/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-4 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/11/06/%f0%9f%9a%a8-microsoft-purview-roadmap-575284-retention-doesnt-have-to-mean-keeping-every-file-version-forever/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-5 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="576" data-attachment-id="443" data-permalink="https://jimtalks.co.uk/2026/11/06/%f0%9f%9a%a8-microsoft-purview-roadmap-575284-retention-doesnt-have-to-mean-keeping-every-file-version-forever/microsoft-purview-streamlined-storage-infographic/" data-orig-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Streamlined-Storage-Infographic.png?fit=1672%2C941&amp;ssl=1" data-orig-size="1672,941" data-comments-opened="1" data-image-title="Microsoft Purview Streamlined Storage Infographic" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Streamlined-Storage-Infographic.png?fit=1024%2C576&amp;ssl=1" data-id="443" src="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Streamlined-Storage-Infographic.png?resize=1024%2C576&#038;ssl=1" alt="" class="wp-image-443" srcset="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Streamlined-Storage-Infographic.png?resize=1024%2C576&amp;ssl=1 1024w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Streamlined-Storage-Infographic.png?resize=300%2C169&amp;ssl=1 300w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Streamlined-Storage-Infographic.png?resize=768%2C432&amp;ssl=1 768w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Streamlined-Storage-Infographic.png?resize=1536%2C864&amp;ssl=1 1536w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Streamlined-Storage-Infographic.png?w=1672&amp;ssl=1 1672w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
 </figure>
 
@@ -1711,7 +2149,7 @@
 
 					<description><![CDATA[When people talk about Microsoft Purview Insider Risk Management (IRM), the conversation often focuses on detecting suspicious user activity. Perhaps someone is downloading large volumes of files before leaving the organisation. Maybe sensitive information is being uploaded to an unauthorised cloud service, or a user is attempting to remove or downgrade sensitivity labels. But here&#8217;s [&#8230;]]]></description>
 										<content:encoded><![CDATA[
-<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/11/03/%f0%9f%a4%94-did-you-know-microsoft-purview-insider-risk-management-connects-to-more-of-microsoft-365-than-you-might-think/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-5 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/11/03/%f0%9f%a4%94-did-you-know-microsoft-purview-insider-risk-management-connects-to-more-of-microsoft-365-than-you-might-think/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-6 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="576" data-attachment-id="436" data-permalink="https://jimtalks.co.uk/2026/11/03/%f0%9f%a4%94-did-you-know-microsoft-purview-insider-risk-management-connects-to-more-of-microsoft-365-than-you-might-think/microsoft-purview-insider-risk-hub/" data-orig-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Insider-Risk-Hub.png?fit=1672%2C941&amp;ssl=1" data-orig-size="1672,941" data-comments-opened="1" data-image-title="Microsoft Purview Insider Risk Hub" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Insider-Risk-Hub.png?fit=1024%2C576&amp;ssl=1" data-id="436" src="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Insider-Risk-Hub.png?resize=1024%2C576&#038;ssl=1" alt="" class="wp-image-436" srcset="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Insider-Risk-Hub.png?resize=1024%2C576&amp;ssl=1 1024w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Insider-Risk-Hub.png?resize=300%2C169&amp;ssl=1 300w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Insider-Risk-Hub.png?resize=768%2C432&amp;ssl=1 768w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Insider-Risk-Hub.png?resize=1536%2C864&amp;ssl=1 1536w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Insider-Risk-Hub.png?w=1672&amp;ssl=1 1672w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
 </figure>
 
@@ -2177,7 +2615,7 @@
 
 					<description><![CDATA[Microsoft Purview is continuing to improve how organisations delegate administrative responsibilities without compromising security. Roadmap ID 577187 introduces a new View-Only Device Management role for the device onboarding experience in Microsoft Purview Endpoint Data Loss Prevention (Endpoint DLP). For organisations working towards least-privilege administration, this is a small but meaningful change. The principle is simple: [&#8230;]]]></description>
 										<content:encoded><![CDATA[
-<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/10/21/%f0%9f%9a%a8-microsoft-purview-roadmap-577187-read-only-device-onboarding-access-is-coming/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-6 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/10/21/%f0%9f%9a%a8-microsoft-purview-roadmap-577187-read-only-device-onboarding-access-is-coming/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-7 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="1024" data-attachment-id="422" data-permalink="https://jimtalks.co.uk/2026/10/21/%f0%9f%9a%a8-microsoft-purview-roadmap-577187-read-only-device-onboarding-access-is-coming/read-only-device-image/" data-orig-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Read-Only-Device-image.png?fit=1254%2C1254&amp;ssl=1" data-orig-size="1254,1254" data-comments-opened="1" data-image-title="Read-Only Device image" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Read-Only-Device-image.png?fit=1024%2C1024&amp;ssl=1" data-id="422" src="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Read-Only-Device-image.png?resize=1024%2C1024&#038;ssl=1" alt="" class="wp-image-422" srcset="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Read-Only-Device-image.png?resize=1024%2C1024&amp;ssl=1 1024w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Read-Only-Device-image.png?resize=300%2C300&amp;ssl=1 300w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Read-Only-Device-image.png?resize=150%2C150&amp;ssl=1 150w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Read-Only-Device-image.png?resize=768%2C768&amp;ssl=1 768w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Read-Only-Device-image.png?w=1254&amp;ssl=1 1254w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
 </figure>
 
@@ -2471,7 +2909,7 @@
 
 					<description><![CDATA[Microsoft Purview &#124; Data Loss Prevention &#124; Administrative Units &#124; AI Governance As organisations introduce Microsoft 365 Copilot, Copilot Chat and Copilot Cowork, protecting sensitive information is only part of the challenge. Another question quickly follows: How do you let regional or departmental teams manage their own DLP policies without giving them control over the [&#8230;]]]></description>
 										<content:encoded><![CDATA[
-<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/10/19/%f0%9f%9a%a8-microsoft-purview-roadmap-575287-delegating-copilot-dlp-without-giving-away-the-keys/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-7 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/10/19/%f0%9f%9a%a8-microsoft-purview-roadmap-575287-delegating-copilot-dlp-without-giving-away-the-keys/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-8 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="683" data-attachment-id="415" data-permalink="https://jimtalks.co.uk/2026/10/19/%f0%9f%9a%a8-microsoft-purview-roadmap-575287-delegating-copilot-dlp-without-giving-away-the-keys/delegating-copilot/" data-orig-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Delegating-Copilot.png?fit=1536%2C1024&amp;ssl=1" data-orig-size="1536,1024" data-comments-opened="1" data-image-title="Delegating Copilot" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Delegating-Copilot.png?fit=1024%2C683&amp;ssl=1" data-id="415" src="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Delegating-Copilot.png?resize=1024%2C683&#038;ssl=1" alt="" class="wp-image-415" srcset="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Delegating-Copilot.png?resize=1024%2C683&amp;ssl=1 1024w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Delegating-Copilot.png?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Delegating-Copilot.png?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Delegating-Copilot.png?w=1536&amp;ssl=1 1536w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
 </figure>
 
@@ -2675,7 +3113,7 @@
 
 					<description><![CDATA[Microsoft Purview &#124; Data Loss Prevention &#124; Microsoft Entra Global Secure Access How do you protect sensitive information when users upload it to a website your organisation hasn&#8217;t explicitly identified or sanctioned? It&#8217;s a challenge for information security teams. Organisations can build detailed Data Loss Prevention (DLP) policies for known cloud applications, but users can [&#8230;]]]></description>
 										<content:encoded><![CDATA[
-<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/10/13/%f0%9f%9a%a8-microsoft-purview-roadmap-575285-extending-network-dlp-beyond-known-cloud-apps/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-8 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/10/13/%f0%9f%9a%a8-microsoft-purview-roadmap-575285-extending-network-dlp-beyond-known-cloud-apps/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-9 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="683" data-attachment-id="407" data-permalink="https://jimtalks.co.uk/2026/10/13/%f0%9f%9a%a8-microsoft-purview-roadmap-575285-extending-network-dlp-beyond-known-cloud-apps/designer-1-2/" data-orig-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Designer-1-1.png?fit=1536%2C1024&amp;ssl=1" data-orig-size="1536,1024" data-comments-opened="1" data-image-title="Designer (1)" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Designer-1-1.png?fit=1024%2C683&amp;ssl=1" data-id="407" src="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Designer-1-1.png?resize=1024%2C683&#038;ssl=1" alt="" class="wp-image-407" srcset="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Designer-1-1.png?resize=1024%2C683&amp;ssl=1 1024w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Designer-1-1.png?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Designer-1-1.png?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Designer-1-1.png?w=1536&amp;ssl=1 1536w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
 </figure>
 
@@ -2895,7 +3333,7 @@
 
 					<description><![CDATA[Microsoft Purview is extending sensitivity labels to Microsoft Entra cloud security groups. Here&#8217;s why that matters for identity, access management and information governance. Sensitivity labels are an important part of Microsoft Purview Information Protection. They help organisations classify information and, when configured for supported workloads, apply protection and governance settings. But what happens when we [&#8230;]]]></description>
 										<content:encoded><![CDATA[
-<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/10/09/%f0%9f%9a%a8-microsoft-purview-roadmap-568217-sensitivity-labels-are-coming-to-entra-security-groups/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-9 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/10/09/%f0%9f%9a%a8-microsoft-purview-roadmap-568217-sensitivity-labels-are-coming-to-entra-security-groups/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-10 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="683" data-attachment-id="399" data-permalink="https://jimtalks.co.uk/2026/10/09/%f0%9f%9a%a8-microsoft-purview-roadmap-568217-sensitivity-labels-are-coming-to-entra-security-groups/image-sensitivity-labels-to-security-groups/" data-orig-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Image-Sensitivity-labels-to-Security-Groups.png?fit=1536%2C1024&amp;ssl=1" data-orig-size="1536,1024" data-comments-opened="1" data-image-title="Image &amp;#8211; Sensitivity labels to Security Groups" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Image-Sensitivity-labels-to-Security-Groups.png?fit=1024%2C683&amp;ssl=1" data-id="399" src="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Image-Sensitivity-labels-to-Security-Groups.png?resize=1024%2C683&#038;ssl=1" alt="" class="wp-image-399" srcset="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Image-Sensitivity-labels-to-Security-Groups.png?resize=1024%2C683&amp;ssl=1 1024w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Image-Sensitivity-labels-to-Security-Groups.png?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Image-Sensitivity-labels-to-Security-Groups.png?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Image-Sensitivity-labels-to-Security-Groups.png?w=1536&amp;ssl=1 1536w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
 </figure>
 
@@ -3169,777 +3607,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">398</post-id>	</item>
-		<item>
-		<title>🚨 Microsoft Purview Is Retiring DSPM Classic &#8211; Here’s What You Need to Do</title>
-		<link>https://jimtalks.co.uk/2026/09/29/%f0%9f%9a%a8-microsoft-purview-is-retiring-dspm-classic-heres-what-you-need-to-do/</link>
-					<comments>https://jimtalks.co.uk/2026/09/29/%f0%9f%9a%a8-microsoft-purview-is-retiring-dspm-classic-heres-what-you-need-to-do/#respond</comments>
-		
-		<dc:creator><![CDATA[JimTalksGovernance]]></dc:creator>
-		<pubDate>Tue, 29 Sep 2026 17:00:55 +0000</pubDate>
-				<category><![CDATA[Microsoft]]></category>
-		<guid isPermaLink="false">https://jimtalks.co.uk/?p=384</guid>
-
-					<description><![CDATA[If your organisation is still using the classic Microsoft Purview Data Security Posture Management experiences, there is a change coming that you should put on the radar now. Microsoft Message Center update MC1481315 confirms that Microsoft is retiring: The retirement begins 30 November 2026, with the classic experiences expected to be fully retired by 31 [&#8230;]]]></description>
-										<content:encoded><![CDATA[
-<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/09/29/%f0%9f%9a%a8-microsoft-purview-is-retiring-dspm-classic-heres-what-you-need-to-do/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-10 is-layout-flex wp-block-gallery-is-layout-flex">
-<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="683" data-attachment-id="385" data-permalink="https://jimtalks.co.uk/2026/09/29/%f0%9f%9a%a8-microsoft-purview-is-retiring-dspm-classic-heres-what-you-need-to-do/chatgpt-image-sep-29-2026-05_37_59-pm/" data-orig-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/09/ChatGPT-Image-Sep-29-2026-05_37_59-PM.png?fit=1536%2C1024&amp;ssl=1" data-orig-size="1536,1024" data-comments-opened="1" data-image-title="ChatGPT Image Sep 29, 2026, 05_37_59 PM" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/09/ChatGPT-Image-Sep-29-2026-05_37_59-PM.png?fit=1024%2C683&amp;ssl=1" data-id="385" src="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/09/ChatGPT-Image-Sep-29-2026-05_37_59-PM.png?resize=1024%2C683&#038;ssl=1" alt="" class="wp-image-385" srcset="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/09/ChatGPT-Image-Sep-29-2026-05_37_59-PM.png?resize=1024%2C683&amp;ssl=1 1024w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/09/ChatGPT-Image-Sep-29-2026-05_37_59-PM.png?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/09/ChatGPT-Image-Sep-29-2026-05_37_59-PM.png?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/09/ChatGPT-Image-Sep-29-2026-05_37_59-PM.png?w=1536&amp;ssl=1 1536w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
-</figure>
-
-
-
-<p class="wp-block-paragraph">If your organisation is still using the classic Microsoft Purview Data Security Posture Management experiences, there is a change coming that you should put on the radar now.</p>
-
-
-
-<p class="wp-block-paragraph">Microsoft Message Center update <strong>MC1481315</strong> confirms that Microsoft is retiring:</p>
-
-
-
-<ul class="wp-block-list">
-<li><strong>Microsoft Purview Data Security Posture Management (DSPM) classic</strong></li>
-
-
-
-<li><strong>Microsoft Purview DSPM for AI classic</strong></li>
-</ul>
-
-
-
-<p class="wp-block-paragraph">The retirement begins <strong>30 November 2026</strong>, with the classic experiences expected to be fully retired by <strong>31 December 2026</strong>.</p>
-
-
-
-<p class="wp-block-paragraph">This isn&#8217;t simply a navigation change.</p>
-
-
-
-<p class="wp-block-paragraph">Microsoft is moving customers towards a <strong>single, unified DSPM experience</strong> that brings together data security posture management across traditional data sources, AI applications and AI agents and in my view, that tells us something quite important about where Microsoft sees data security heading.</p>
-
-
-
-<p class="wp-block-paragraph"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>DSPM for AI is becoming part of DSPM</strong></p>
-
-
-
-<p class="wp-block-paragraph">The original DSPM experiences had a fairly obvious separation. You had traditional DSPM looking at your broader data security posture, then you had <strong>DSPM for AI</strong>, focused specifically on AI applications, Copilot experiences, agents and the risks associated with AI interactions.</p>
-
-
-
-<p class="wp-block-paragraph">That separation is now going away.</p>
-
-
-
-<p class="wp-block-paragraph">Microsoft has converged DSPM and DSPM for AI into a single experience.</p>
-
-
-
-<p class="wp-block-paragraph">The current Microsoft Learn documentation describes the new DSPM as a unified solution designed to help organisations <strong>discover, protect and investigate data risks</strong>, while bringing AI applications and agents into the same experience.</p>
-
-
-
-<p class="wp-block-paragraph">That&#8217;s an important change in mindset. AI isn&#8217;t being treated as a completely separate data security problem anymore.</p>
-
-
-
-<p class="wp-block-paragraph">It&#8217;s becoming part of the overall data security posture, and I think that&#8217;s the right direction.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>So what actually changes?</strong></p>
-
-
-
-<p class="wp-block-paragraph">From <strong>30 November 2026</strong>, Microsoft will begin retiring the classic experiences.</p>
-
-
-
-<p class="wp-block-paragraph">By <strong>31 December 2026</strong>, they will no longer be available.</p>
-
-
-
-<p class="wp-block-paragraph">Microsoft&#8217;s current guidance is that organisations should use the new:</p>
-
-
-
-<p class="wp-block-paragraph"><strong>Microsoft Purview portal → Solutions → DSPM</strong></p>
-
-
-
-<p class="wp-block-paragraph">instead.</p>
-
-
-
-<p class="wp-block-paragraph">The new experience brings together capabilities including:</p>
-
-
-
-<ul class="wp-block-list">
-<li>Posture</li>
-
-
-
-<li>Reports</li>
-
-
-
-<li>Remediation actions</li>
-
-
-
-<li>Data security objectives</li>
-
-
-
-<li>Activity Explorer</li>
-
-
-
-<li>Data risk assessments</li>
-
-
-
-<li>Apps and agents</li>
-
-
-
-<li>AI activity visibility</li>
-
-
-
-<li>Investigation workflows</li>
-</ul>
-
-
-
-<p class="wp-block-paragraph">Microsoft has also published a task-mapping guide showing where familiar DSPM and DSPM for AI activities have moved in the new experience.</p>
-
-
-
-<p class="wp-block-paragraph">So this isn&#8217;t a case of Microsoft simply turning off an old portal page. The functionality has been reorganised around the new DSPM model.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>What happens to the things you already use?</strong></p>
-
-
-
-<p class="wp-block-paragraph">This is probably the most important question for administrators.</p>
-
-
-
-<p class="wp-block-paragraph">Microsoft&#8217;s task mapping gives us a useful indication of how the transition works.</p>
-
-
-
-<p class="wp-block-paragraph">For example:</p>
-
-
-
-<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td><strong>What you used in classic DSPM</strong></td><td><strong>Where to find it now</strong></td></tr><tr><td>Recommendations</td><td>DSPM → Actions → Remediation actions</td></tr><tr><td>Reports and trends</td><td>DSPM → Reports</td></tr><tr><td>AI app recommendations</td><td>DSPM → Actions → Remediation actions</td></tr><tr><td>Microsoft 365 Copilot overview</td><td>DSPM → Reports → Microsoft 365 Copilot</td></tr><tr><td>Apps and agents</td><td>DSPM → Discover → Apps and agents</td></tr><tr><td>AI Activity Explorer</td><td>DSPM → Discover → Activity Explorer → AI activities</td></tr><tr><td>Data risk assessments</td><td>DSPM → Discover → Data risk assessments</td></tr><tr><td>Security Copilot promptbooks</td><td>DSPM → Posture</td></tr></tbody></table></figure>
-
-
-
-<p class="wp-block-paragraph">Microsoft describes many of these activities as now being embedded into <strong>data security objectives</strong>, which are designed to connect a desired business outcome with the Purview capabilities and actions needed to achieve it.</p>
-
-
-
-<p class="wp-block-paragraph">That is an interesting evolution.</p>
-
-
-
-<p class="wp-block-paragraph">We&#8217;re moving from:</p>
-
-
-
-<p class="wp-block-paragraph"><strong>“Here are lots of security capabilities.”</strong> towards <strong>“What security outcome are you trying to achieve?”</strong></p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>Why I think this change matters</strong></p>
-
-
-
-<p class="wp-block-paragraph">For me, the really interesting part isn&#8217;t the retirement date. It&#8217;s the <strong>convergence</strong>.</p>
-
-
-
-<p class="wp-block-paragraph">We&#8217;ve spent a lot of time talking about AI governance as though it were a completely separate discipline.</p>
-
-
-
-<p class="wp-block-paragraph">AI governance.</p>
-
-
-
-<p class="wp-block-paragraph">Data governance.</p>
-
-
-
-<p class="wp-block-paragraph">Information protection.</p>
-
-
-
-<p class="wp-block-paragraph">DLP.</p>
-
-
-
-<p class="wp-block-paragraph">Insider Risk.</p>
-
-
-
-<p class="wp-block-paragraph">Compliance.</p>
-
-
-
-<p class="wp-block-paragraph">Security.</p>
-
-
-
-<p class="wp-block-paragraph">But increasingly, those things overlap. Consider a simple example. An employee uses Copilot or an AI agent.</p>
-
-
-
-<p class="wp-block-paragraph">The AI can access information that the employee already has permission to access.</p>
-
-
-
-<p class="wp-block-paragraph">Some of that information might be:</p>
-
-
-
-<ul class="wp-block-list">
-<li>sensitive</li>
-
-
-
-<li>poorly governed</li>
-
-
-
-<li>overshared</li>
-
-
-
-<li>stale</li>
-
-
-
-<li>incorrectly labelled</li>
-
-
-
-<li>sitting in an old SharePoint site</li>
-
-
-
-<li>subject to inappropriate permissions</li>
-
-
-
-<li>no longer required by the organisation</li>
-</ul>
-
-
-
-<p class="wp-block-paragraph">The AI hasn&#8217;t necessarily broken a rule, it may simply be operating within the permissions and controls it has been given. That means the question isn&#8217;t only:</p>
-
-
-
-<p class="wp-block-paragraph"><strong>“Is our AI secure?”</strong></p>
-
-
-
-<p class="wp-block-paragraph">We also need to ask:</p>
-
-
-
-<p class="wp-block-paragraph"><strong>“Is the data that our AI can reach secure?”</strong></p>
-
-
-
-<p class="wp-block-paragraph">That is where the convergence of DSPM and DSPM for AI becomes particularly interesting.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>AI governance is becoming data governance</strong></p>
-
-
-
-<p class="wp-block-paragraph">I&#8217;ve written about this quite a bit recently, but I think this Microsoft change reinforces the point. AI governance increasingly starts with the data underneath the AI.</p>
-
-
-
-<p class="wp-block-paragraph">You need to understand:</p>
-
-
-
-<p class="wp-block-paragraph"><strong>DATA → IDENTITY → AI → AGENT → ACTION → OUTCOME</strong></p>
-
-
-
-<p class="wp-block-paragraph">What data can be accessed?</p>
-
-
-
-<p class="wp-block-paragraph">Who can access it?</p>
-
-
-
-<p class="wp-block-paragraph">What AI application or agent can process it?</p>
-
-
-
-<p class="wp-block-paragraph">What can that agent do?</p>
-
-
-
-<p class="wp-block-paragraph">What actions can it take?</p>
-
-
-
-<p class="wp-block-paragraph">And ultimately, what happens as a result?</p>
-
-
-
-<p class="wp-block-paragraph">That&#8217;s not just an AI governance problem.</p>
-
-
-
-<p class="wp-block-paragraph">That&#8217;s data governance.</p>
-
-
-
-<p class="wp-block-paragraph">That&#8217;s information governance.</p>
-
-
-
-<p class="wp-block-paragraph">That&#8217;s security governance.</p>
-
-
-
-<p class="wp-block-paragraph">And that&#8217;s exactly why I think bringing these capabilities together makes sense.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>Don&#8217;t wait until December</strong></p>
-
-
-
-<p class="wp-block-paragraph">If you&#8217;re currently using DSPM classic or DSPM for AI classic, I wouldn&#8217;t wait for the retirement window to start thinking about this.</p>
-
-
-
-<p class="wp-block-paragraph">Microsoft&#8217;s message is clear: organisations using the classic experiences need to transition their remaining workflows to the current DSPM experience.</p>
-
-
-
-<p class="wp-block-paragraph">I&#8217;d approach this as a small governance exercise rather than simply a UI migration.</p>
-
-
-
-<ol class="wp-block-list">
-<li><strong>Find out who is using the classic experiences</strong></li>
-</ol>
-
-
-
-<p class="wp-block-paragraph">Identify your:</p>
-
-
-
-<ul class="wp-block-list">
-<li>Purview administrators</li>
-
-
-
-<li>Security administrators</li>
-
-
-
-<li>Compliance administrators</li>
-
-
-
-<li>AI governance teams</li>
-
-
-
-<li>Data governance teams</li>
-</ul>
-
-
-
-<p class="wp-block-paragraph">Then establish whether anyone still relies on the classic experiences. Don&#8217;t assume nobody is using them just because the new DSPM experience is already available.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>2. Document the existing workflows</strong></p>
-
-
-
-<p class="wp-block-paragraph">Don&#8217;t just document “we use DSPM”. Document what people actually do.</p>
-
-
-
-<p class="wp-block-paragraph">For example:</p>
-
-
-
-<ul class="wp-block-list">
-<li>Review AI activity</li>
-
-
-
-<li>Investigate data risk assessments</li>
-
-
-
-<li>Review recommendations</li>
-
-
-
-<li>Monitor Copilot activity</li>
-
-
-
-<li>Investigate sensitive information</li>
-
-
-
-<li>Review AI applications</li>
-
-
-
-<li>Monitor policies</li>
-
-
-
-<li>Produce management reports</li>
-
-
-
-<li>Review posture</li>
-
-
-
-<li>Use Security Copilot promptbooks</li>
-</ul>
-
-
-
-<p class="wp-block-paragraph">Then map those activities to the new DSPM experience. Microsoft has already provided a task-mapping guide specifically for this purpose.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>3. Check permissions</strong></p>
-
-
-
-<p class="wp-block-paragraph">Make sure your administrators can actually access the new experience.</p>
-
-
-
-<p class="wp-block-paragraph">Microsoft currently documents access through roles including the Microsoft Entra Compliance Administrator role, Global Administrator, and Microsoft Purview Compliance Administrator role group, with some activities requiring additional permissions.</p>
-
-
-
-<p class="wp-block-paragraph">Don&#8217;t discover a permissions problem on the day the old experience disappears.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>4. Update your operational procedures</strong></p>
-
-
-
-<p class="wp-block-paragraph">If your SOC, compliance team or data governance team has procedures that say:</p>
-
-
-
-<p class="wp-block-paragraph">Purview → DSPM for AI → Reports</p>
-
-
-
-<p class="wp-block-paragraph">those procedures are going to need updating.</p>
-
-
-
-<p class="wp-block-paragraph">The same applies to:</p>
-
-
-
-<ul class="wp-block-list">
-<li>Runbooks</li>
-
-
-
-<li>Training material</li>
-
-
-
-<li>Internal documentation</li>
-
-
-
-<li>Help desk guidance</li>
-
-
-
-<li>Screenshots</li>
-
-
-
-<li>Governance procedures</li>
-
-
-
-<li>Operational checklists</li>
-</ul>
-
-
-
-<p class="wp-block-paragraph">Small change? Yes. But these are exactly the things that get forgotten during platform transitions.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>And here&#8217;s the bigger governance opportunity</strong></p>
-
-
-
-<p class="wp-block-paragraph">I wouldn&#8217;t treat this purely as a retirement exercise.</p>
-
-
-
-<p class="wp-block-paragraph">Use it as an opportunity to ask:</p>
-
-
-
-<p class="wp-block-paragraph"><strong>What does our data security posture actually look like today?</strong></p>
-
-
-
-<p class="wp-block-paragraph">The new DSPM experience gives organisations a more unified place to look at posture, investigations, reports, recommendations and objectives.</p>
-
-
-
-<p class="wp-block-paragraph">So rather than simply moving an existing process from:</p>
-
-
-
-<p class="wp-block-paragraph"><strong>Classic DSPM → New DSPM</strong></p>
-
-
-
-<p class="wp-block-paragraph">ask whether the process itself needs improving.</p>
-
-
-
-<p class="wp-block-paragraph">For example:</p>
-
-
-
-<p class="wp-block-paragraph"><strong>DISCOVER</strong></p>
-
-
-
-<p class="wp-block-paragraph">What sensitive data do we have?</p>
-
-
-
-<p class="wp-block-paragraph"><strong>UNDERSTAND</strong></p>
-
-
-
-<p class="wp-block-paragraph">Who can access it and where is it exposed?</p>
-
-
-
-<p class="wp-block-paragraph"><strong>ASSESS</strong></p>
-
-
-
-<p class="wp-block-paragraph">What risks does that create for Copilot, AI applications and agents?</p>
-
-
-
-<p class="wp-block-paragraph"><strong>PROTECT</strong></p>
-
-
-
-<p class="wp-block-paragraph">Which controls do we need?</p>
-
-
-
-<p class="wp-block-paragraph"><strong>REMEDIATE</strong></p>
-
-
-
-<p class="wp-block-paragraph">What needs fixing?</p>
-
-
-
-<p class="wp-block-paragraph"><strong>MONITOR</strong></p>
-
-
-
-<p class="wp-block-paragraph">Has our posture actually improved?</p>
-
-
-
-<p class="wp-block-paragraph">That is a much more useful governance lifecycle than simply checking whether a dashboard is available.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>One more thing: don&#8217;t confuse retirement with loss of capability</strong></p>
-
-
-
-<p class="wp-block-paragraph">This is worth making clear.</p>
-
-
-
-<p class="wp-block-paragraph">Microsoft isn&#8217;t saying:</p>
-
-
-
-<p class="wp-block-paragraph">“DSPM is going away.”</p>
-
-
-
-<p class="wp-block-paragraph">Quite the opposite.</p>
-
-
-
-<p class="wp-block-paragraph">Microsoft is retiring the <strong>classic experiences</strong> and directing customers towards the newer unified DSPM experience.</p>
-
-
-
-<p class="wp-block-paragraph">Microsoft&#8217;s current documentation explicitly says the classic versions have been replaced by the new version, which has broader reach, AI application and agent support, and simplified management.</p>
-
-
-
-<p class="wp-block-paragraph">Microsoft also stated when the new DSPM experience became generally available that it was designed to unify DSPM across scenarios from discovery through protection and remediation, with expanded reporting and third-party visibility.</p>
-
-
-
-<p class="wp-block-paragraph">So the direction of travel is pretty clear.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>Less separation. More convergence.</strong></p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph"><strong><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f4a1.png" alt="💡" class="wp-smiley" style="height: 1em; max-height: 1em;" /> The Jim Talks takeaway</strong></p>
-
-
-
-<p class="wp-block-paragraph">If you&#8217;re still using DSPM classic or DSPM for AI classic, I&#8217;d put a small migration task on your roadmap now, not because December is particularly scary.</p>
-
-
-
-<p class="wp-block-paragraph">Because this is an opportunity to move your organisation towards a more joined-up approach to data security.</p>
-
-
-
-<p class="wp-block-paragraph">Review the classic workflows.</p>
-
-
-
-<p class="wp-block-paragraph">Map them to the new DSPM experience.</p>
-
-
-
-<p class="wp-block-paragraph">Check permissions.</p>
-
-
-
-<p class="wp-block-paragraph">Test the new workflows.</p>
-
-
-
-<p class="wp-block-paragraph">Update your documentation.</p>
-
-
-
-<p class="wp-block-paragraph">Then use the move as an opportunity to reassess your wider data security posture, because ultimately, this isn&#8217;t really about a retiring Purview experience. It&#8217;s about Microsoft bringing data security, AI security and governance closer together.</p>
-
-
-
-<p class="wp-block-paragraph">And that makes sense.</p>
-
-
-
-<p class="wp-block-paragraph">The more AI applications and agents we deploy, the less useful it becomes to treat AI governance as something that sits beside data governance.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>AI governance is becoming data governance.</strong></p>
-
-
-
-<p class="wp-block-paragraph">And Microsoft Purview&#8217;s new DSPM experience is starting to reflect that.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>Microsoft Learn</strong></p>
-
-
-
-<p class="wp-block-paragraph"><a href="https://learn.microsoft.com/en-us/purview/data-security-posture-management-learn-about?utm_source=chatgpt.com">Learn about Microsoft Purview Data Security Posture Management (DSPM)</a></p>
-
-
-
-<p class="wp-block-paragraph"><a href="https://learn.microsoft.com/en-us/purview/dspm-task-mapping?utm_source=chatgpt.com">Map tasks from DSPM classic and DSPM for AI classic to the new DSPM</a></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://jimtalks.co.uk/2026/09/29/%f0%9f%9a%a8-microsoft-purview-is-retiring-dspm-classic-heres-what-you-need-to-do/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">384</post-id>	</item>
 	</channel>
 </rss>
