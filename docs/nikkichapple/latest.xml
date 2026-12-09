@@ -18,7 +18,7 @@
 	hourly	</sy:updatePeriod>
 	<sy:updateFrequency>
 	1	</sy:updateFrequency>
-	<generator>https://wordpress.org/?v=7.1.5</generator>
+	<generator>https://wordpress.org/?v=7.2</generator>
 	<itunes:category text="Technology" />
 	<itunes:author>Nikki Chapple and Ryan John Murphy</itunes:author>
 	<itunes:owner>
@@ -570,7 +570,7 @@
 
 
 
-<p class="has-custom-css wp-custom-css-467cfdc5 wp-block-paragraph">Nikki Chapple is a dual Microsoft MVP (Microsoft 365 and Security) and Principal Cloud Architect at CloudWay, helping enterprises reduce data exposure, prevent data loss, and manage AI risk across Microsoft 365. <a href="https://nikkichapple.com/about-nikki-chapple/">More about Nikki</a>.</p>
+<p class="has-custom-css wp-block-paragraph">Nikki Chapple is a dual Microsoft MVP (Microsoft 365 and Security) and Principal Cloud Architect at CloudWay, helping enterprises reduce data exposure, prevent data loss, and manage AI risk across Microsoft 365. <a href="https://nikkichapple.com/about-nikki-chapple/">More about Nikki</a>.</p>
 
 
 
@@ -1156,7 +1156,7 @@
 
 
 
-<p class="has-custom-css wp-custom-css-467cfdc5 wp-block-paragraph">Nikki Chapple is a dual Microsoft MVP (Microsoft 365 and Security) and Principal Cloud Architect at CloudWay, helping enterprises reduce data exposure, prevent data loss, and manage AI risk across Microsoft 365. <a href="https://nikkichapple.com/about-nikki-chapple/">More about Nikki</a>.</p>
+<p class="has-custom-css wp-block-paragraph">Nikki Chapple is a dual Microsoft MVP (Microsoft 365 and Security) and Principal Cloud Architect at CloudWay, helping enterprises reduce data exposure, prevent data loss, and manage AI risk across Microsoft 365. <a href="https://nikkichapple.com/about-nikki-chapple/">More about Nikki</a>.</p>
 
 
 
@@ -1552,7 +1552,7 @@
 
 
 
-<p class="has-custom-css wp-custom-css-467cfdc5 wp-block-paragraph">Nikki Chapple is a dual Microsoft MVP (Microsoft 365 and Security) and Principal Cloud Architect at CloudWay, helping enterprises reduce data exposure, prevent data loss, and manage AI risk across Microsoft 365. <a href="https://nikkichapple.com/about-nikki-chapple/">More about Nikki</a>.</p>
+<p class="has-custom-css wp-block-paragraph">Nikki Chapple is a dual Microsoft MVP (Microsoft 365 and Security) and Principal Cloud Architect at CloudWay, helping enterprises reduce data exposure, prevent data loss, and manage AI risk across Microsoft 365. <a href="https://nikkichapple.com/about-nikki-chapple/">More about Nikki</a>.</p>
 
 
 
@@ -2237,81 +2237,81 @@ We can block, control and enable
 <h2 id="frequently-asked-questions-about-shadow-ai" class="wp-block-heading">Frequently Asked Questions (FAQ)</h2>
 
 
-<div id="rank-math-faq" class="rank-math-block">
+<div class="rank-math-block" id="rank-math-faq">
 <div class="rank-math-list ">
-<div id="faq-question-1780140187695" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1780140187695">
 <h3 class="rank-math-question ">What is Shadow AI?</h3>
 <div class="rank-math-answer ">
 
-<p>Shadow AI is the use of AI tools without the knowledge, approval, or governance of an organisation’s IT or security teams.<br />This typically involves employees using public or consumer-grade AI services for work tasks, often with company data. The risk is that sensitive information leaves the organisation the moment a prompt is submitted, usually without visibility or control.</p>
+<p>Shadow AI is the use of AI tools without the knowledge, approval, or governance of an organisation’s IT or security teams.<br>This typically involves employees using public or consumer-grade AI services for work tasks, often with company data. The risk is that sensitive information leaves the organisation the moment a prompt is submitted, usually without visibility or control.</p>
 
 </div>
 </div>
-<div id="faq-question-1780230772892" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1780230772892">
 <h3 class="rank-math-question ">Why is Shadow AI a risk?</h3>
 <div class="rank-math-answer ">
 
-<p>Shadow AI introduces three immediate risks:<br /><strong>Data leakage</strong> as sensitive information is shared outside the organisation<br /><strong>Compliance gaps</strong> where regulatory or contractual obligations may be breached<br /><strong>Loss of visibility and control</strong> over how data is being used<br />The challenge is not malicious behaviour. It is that productivity is happening outside governed environments.</p>
+<p>Shadow AI introduces three immediate risks:<br><strong>Data leakage</strong> as sensitive information is shared outside the organisation<br><strong>Compliance gaps</strong> where regulatory or contractual obligations may be breached<br><strong>Loss of visibility and control</strong> over how data is being used<br>The challenge is not malicious behaviour. It is that productivity is happening outside governed environments.</p>
 
 </div>
 </div>
-<div id="faq-question-1780140203849" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1780140203849">
 <h3 class="rank-math-question ">Is Microsoft 365 Copilot considered Shadow AI?</h3>
 <div class="rank-math-answer ">
 
-<p>No.<br />Microsoft 365 Copilot is enterprise-grade AI that operates within your Microsoft 365 tenant. It respects your existing permissions model, sensitivity labels, and data loss prevention policies, and activity is auditable.<br />Shadow AI typically refers to public or unsanctioned tools that operate outside these controls.</p>
+<p>No.<br>Microsoft 365 Copilot is enterprise-grade AI that operates within your Microsoft 365 tenant. It respects your existing permissions model, sensitivity labels, and data loss prevention policies, and activity is auditable.<br>Shadow AI typically refers to public or unsanctioned tools that operate outside these controls.</p>
 
 </div>
 </div>
-<div id="faq-question-1780140221508" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1780140221508">
 <h3 class="rank-math-question ">How do organisations typically discover Shadow AI?</h3>
 <div class="rank-math-answer ">
 
-<p>Most organisations do not discover Shadow AI through a security alert.<br />It usually starts with a question such as:<br />“Are people putting sensitive data into AI tools?”<br />From there, organisations move through a pattern:<br />Discovering AI usage through visibility tools<br />Mapping where sensitive data is exposed<br />Realising the scale of unmanaged risk<br />Discovery is usually the turning point from assumption to evidence.</p>
+<p>Most organisations do not discover Shadow AI through a security alert.<br>It usually starts with a question such as:<br>“Are people putting sensitive data into AI tools?”<br>From there, organisations move through a pattern:<br>Discovering AI usage through visibility tools<br>Mapping where sensitive data is exposed<br>Realising the scale of unmanaged risk<br>Discovery is usually the turning point from assumption to evidence.</p>
 
 </div>
 </div>
-<div id="faq-question-1780140245896" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1780140245896">
 <h3 class="rank-math-question ">Can you stop employees using AI tools?</h3>
 <div class="rank-math-answer ">
 
-<p>In practice, no.<br />Users will continue to adopt tools that help them work faster.<br />The objective is not to stop AI usage. The objective is to <strong>govern it</strong>, by:<br />Providing safe, enterprise alternatives<br />Reducing risk from unmanaged tools<br />Controlling what data can be shared</p>
+<p>In practice, no.<br>Users will continue to adopt tools that help them work faster.<br>The objective is not to stop AI usage. The objective is to <strong>govern it</strong>, by:<br>Providing safe, enterprise alternatives<br>Reducing risk from unmanaged tools<br>Controlling what data can be shared</p>
 
 </div>
 </div>
-<div id="faq-question-1780140258014" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1780140258014">
 <h3 class="rank-math-question ">What is the first step in Shadow AI governance?</h3>
 <div class="rank-math-answer ">
 
-<p>The first step is <strong>visibility</strong>.<br />You need to understand:<br />Which AI tools are being used<br />Who is using them<br />What data may already be exposed<br />Without visibility, governance decisions are based on assumptions rather than evidence.</p>
+<p>The first step is <strong>visibility</strong>.<br>You need to understand:<br>Which AI tools are being used<br>Who is using them<br>What data may already be exposed<br>Without visibility, governance decisions are based on assumptions rather than evidence.</p>
 
 </div>
 </div>
-<div id="faq-question-1780230855213" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1780230855213">
 <h3 class="rank-math-question ">What is the best way to control Shadow AI risk?</h3>
 <div class="rank-math-answer ">
 
-<p>A practical approach focuses on two core controls:<br /><strong>Control the apps</strong> so you decide which AI tools are allowed<br /><strong>Control the data</strong> so sensitive information cannot be shared inappropriately<br />This aligns with Microsoft’s recommended model of discovering, assessing, controlling apps, and controlling data.</p>
+<p>A practical approach focuses on two core controls:<br><strong>Control the apps</strong> so you decide which AI tools are allowed<br><strong>Control the data</strong> so sensitive information cannot be shared inappropriately<br>This aligns with Microsoft’s recommended model of discovering, assessing, controlling apps, and controlling data.</p>
 
 </div>
 </div>
-<div id="faq-question-1780230866852" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1780230866852">
 <h3 class="rank-math-question ">What is the biggest mistake organisations make with Shadow AI?</h3>
 <div class="rank-math-answer ">
 
-<p>The most common mistake is focusing on <strong>blocking</strong> rather than <strong>understanding and governing</strong>.<br />Other frequent mistakes include:<br />Treating all AI tools as equal<br />Ignoring the data layer<br />Relying on users to manage risk themselves<br />Starting with policy before visibility<br />Effective governance starts with understanding how AI is actually being used.</p>
+<p>The most common mistake is focusing on <strong>blocking</strong> rather than <strong>understanding and governing</strong>.<br>Other frequent mistakes include:<br>Treating all AI tools as equal<br>Ignoring the data layer<br>Relying on users to manage risk themselves<br>Starting with policy before visibility<br>Effective governance starts with understanding how AI is actually being used.</p>
 
 </div>
 </div>
-<div id="faq-question-1780230881620" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1780230881620">
 <h3 class="rank-math-question ">What should organisations do next?</h3>
 <div class="rank-math-answer ">
 
-<p>Start simple:<br />Establish visibility into AI usage<br />Identify the highest-risk scenarios<br />Apply proportionate controls<br />Protect sensitive data<br />Progress matters more than perfection.</p>
+<p>Start simple:<br>Establish visibility into AI usage<br>Identify the highest-risk scenarios<br>Apply proportionate controls<br>Protect sensitive data<br>Progress matters more than perfection.</p>
 
 </div>
 </div>
-<div id="faq-question-1780232726742" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1780232726742">
 <h3 class="rank-math-question ">What is Shadow AI governance?</h3>
 <div class="rank-math-answer ">
 
@@ -2342,7 +2342,7 @@ We can block, control and enable
 
 
 
-<p class="has-custom-css wp-custom-css-467cfdc5 wp-block-paragraph">Nikki Chapple is a dual Microsoft MVP (Microsoft 365 and Security) and Principal Cloud Architect at CloudWay, helping enterprises reduce data exposure, prevent data loss, and manage AI risk across Microsoft 365. <a href="https://nikkichapple.com/about-nikki-chapple/">More about Nikki</a>.</p>
+<p class="has-custom-css wp-block-paragraph">Nikki Chapple is a dual Microsoft MVP (Microsoft 365 and Security) and Principal Cloud Architect at CloudWay, helping enterprises reduce data exposure, prevent data loss, and manage AI risk across Microsoft 365. <a href="https://nikkichapple.com/about-nikki-chapple/">More about Nikki</a>.</p>
 
 
 
@@ -3809,93 +3809,93 @@ We can block, control and enable
 <h2 id="frequently-asked-questions-faq" class="wp-block-heading">Frequently Asked Questions (FAQ)</h2>
 
 
-<div id="rank-math-faq" class="rank-math-block">
+<div class="rank-math-block" id="rank-math-faq">
 <div class="rank-math-list ">
-<div id="faq-question-1759164759862" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1759164759862">
 <h3 class="rank-math-question ">What is the first step to controlling Shadow AI?</h3>
 <div class="rank-math-answer ">
 
-<p>The first step is visibility.<br />You need to understand which AI tools are being used, who is using them, and how widespread that usage is. Without this, you are making governance decisions without evidence.</p>
+<p>The first step is visibility.<br>You need to understand which AI tools are being used, who is using them, and how widespread that usage is. Without this, you are making governance decisions without evidence.</p>
 
 </div>
 </div>
-<div id="faq-question-1759163907674" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1759163907674">
 <h3 class="rank-math-question ">How do you discover Shadow AI in Microsoft 365?</h3>
 <div class="rank-math-answer ">
 
-<p>Shadow AI can be discovered using a combination of:<br />&#8211; Microsoft Defender for Cloud Apps (Cloud Discovery) for app visibility<br />&#8211; Microsoft Purview DSPM for AI to understand how data is being used<br />&#8211; Network-based controls such as Global Secure Access for additional visibility<br />The key is combining these signals to get a complete view across apps, users, and data.</p>
+<p>Shadow AI can be discovered using a combination of:<br>&#8211; Microsoft Defender for Cloud Apps (Cloud Discovery) for app visibility<br>&#8211; Microsoft Purview DSPM for AI to understand how data is being used<br>&#8211; Network-based controls such as Global Secure Access for additional visibility<br>The key is combining these signals to get a complete view across apps, users, and data.</p>
 
 </div>
 </div>
-<div id="faq-question-1780246190929" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1780246190929">
 <h3 class="rank-math-question ">How do you assess the risk of AI applications?</h3>
 <div class="rank-math-answer ">
 
-<p>You should not treat all AI tools as equal.<br />A practical approach is to assess risk based on:<br />&#8211; Usage (who and how often)<br />&#8211; Use case (business value vs alternatives)<br />&#8211; Vendor risk (security, compliance, data handling)<br />&#8211; Data exposure (what data could be shared or retained)<br />This allows you to make consistent, evidence-based decisions.</p>
+<p>You should not treat all AI tools as equal.<br>A practical approach is to assess risk based on:<br>&#8211; Usage (who and how often)<br>&#8211; Use case (business value vs alternatives)<br>&#8211; Vendor risk (security, compliance, data handling)<br>&#8211; Data exposure (what data could be shared or retained)<br>This allows you to make consistent, evidence-based decisions.</p>
 
 </div>
 </div>
-<div id="faq-question-1759168014073" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1759168014073">
 <h3 class="rank-math-question ">How do you block access to AI tools?</h3>
 <div class="rank-math-answer ">
 
-<p>You can control access at multiple layers:<br />&#8211; Defender for Cloud Apps to sanction or unsanction applications<br />&#8211; Microsoft Entra to apply Conditional Access and restrict users or groups<br />&#8211; Microsoft Intune to control installation and access on managed devices<br />The goal is not to block everything, but to reduce unmanaged and high-risk usage.</p>
+<p>You can control access at multiple layers:<br>&#8211; Defender for Cloud Apps to sanction or unsanction applications<br>&#8211; Microsoft Entra to apply Conditional Access and restrict users or groups<br>&#8211; Microsoft Intune to control installation and access on managed devices<br>The goal is not to block everything, but to reduce unmanaged and high-risk usage.</p>
 
 </div>
 </div>
-<div id="faq-question-1759168062323" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1759168062323">
 <h3 class="rank-math-question ">How do you protect data in AI interactions?</h3>
 <div class="rank-math-answer ">
 
-<p>Microsoft Purview provides the core data protection controls.<br />This includes:<br />&#8211; Data Loss Prevention (DLP) to block sensitive prompts<br />&#8211; Sensitivity labels to protect and restrict access to data<br />&#8211; Endpoint and browser controls to prevent data being pasted or uploaded to AI tools<br />This ensures that even approved AI tools do not receive sensitive data inappropriately.</p>
+<p>Microsoft Purview provides the core data protection controls.<br>This includes:<br>&#8211; Data Loss Prevention (DLP) to block sensitive prompts<br>&#8211; Sensitivity labels to protect and restrict access to data<br>&#8211; Endpoint and browser controls to prevent data being pasted or uploaded to AI tools<br>This ensures that even approved AI tools do not receive sensitive data inappropriately.</p>
 
 </div>
 </div>
-<div id="faq-question-1759164807344" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1759164807344">
 <h3 class="rank-math-question ">Can you stop employees using AI tools?</h3>
 <div class="rank-math-answer ">
 
-<p>In practice, no.<br />Users will always find ways to access AI tools.<br />The goal is to govern usage by:<br />&#8211; controlling which apps are allowed<br />&#8211; protecting sensitive data<br />&#8211; guiding users to safer, approved alternatives</p>
+<p>In practice, no.<br>Users will always find ways to access AI tools.<br>The goal is to govern usage by:<br>&#8211; controlling which apps are allowed<br>&#8211; protecting sensitive data<br>&#8211; guiding users to safer, approved alternatives</p>
 
 </div>
 </div>
-<div id="faq-question-1759164773610" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1759164773610">
 <h3 class="rank-math-question ">What Microsoft tools are used for Shadow AI governance?</h3>
 <div class="rank-math-answer ">
 
-<p>The core services are:<br />&#8211; Microsoft Defender for Cloud Apps<br />&#8211; Microsoft Purview<br />&#8211; Microsoft Entra<br />&#8211; Microsoft Intune<br />Together, these provide visibility, control, protection, and governance across the environment.</p>
+<p>The core services are:<br>&#8211; Microsoft Defender for Cloud Apps<br>&#8211; Microsoft Purview<br>&#8211; Microsoft Entra<br>&#8211; Microsoft Intune<br>Together, these provide visibility, control, protection, and governance across the environment.</p>
 
 </div>
 </div>
-<div id="faq-question-1759168105527" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1759168105527">
 <h3 class="rank-math-question ">What prerequisites are needed to use these controls?</h3>
 <div class="rank-math-answer ">
 
-<p>Requirements depend on the level of control you want, but typically include:<br />&#8211; Appropriate Microsoft Purview and Defender licensing<br />&#8211; Audit enabled in Microsoft Purview<br />&#8211; Devices onboarded to Endpoint DLP<br />&#8211; Browser and endpoint controls configured<br />&#8211; Policies deployed for monitoring and enforcement<br />Start with discovery first, then layer in controls progressively.</p>
+<p>Requirements depend on the level of control you want, but typically include:<br>&#8211; Appropriate Microsoft Purview and Defender licensing<br>&#8211; Audit enabled in Microsoft Purview<br>&#8211; Devices onboarded to Endpoint DLP<br>&#8211; Browser and endpoint controls configured<br>&#8211; Policies deployed for monitoring and enforcement<br>Start with discovery first, then layer in controls progressively.</p>
 
 </div>
 </div>
-<div id="faq-question-1780237563569" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1780237563569">
 <h3 class="rank-math-question ">Can Microsoft Purview DLP stop users entering sensitive data into Copilot?</h3>
 <div class="rank-math-answer ">
 
-<p>Yes.<br />Microsoft Purview DLP can:<br />&#8211; Block sensitive prompts<br />&#8211; Restrict access to sensitive data<br />&#8211; Prevent Copilot from using labelled content<br />This helps reduce the risk of sensitive information being exposed through AI interactions.</p>
+<p>Yes.<br>Microsoft Purview DLP can:<br>&#8211; Block sensitive prompts<br>&#8211; Restrict access to sensitive data<br>&#8211; Prevent Copilot from using labelled content<br>This helps reduce the risk of sensitive information being exposed through AI interactions.</p>
 
 </div>
 </div>
-<div id="faq-question-1780237569444" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1780237569444">
 <h3 class="rank-math-question ">Do I need to block all AI tools?</h3>
 <div class="rank-math-answer ">
 
-<p>No.<br />Most organisations achieve better outcomes by:<br />&#8211; replacing unmanaged AI with approved alternatives<br />&#8211; applying controls where risk is highest<br />&#8211; enabling safe usage rather than restricting everything<br />The objective is not elimination.<br />It is controlled adoption.</p>
+<p>No.<br>Most organisations achieve better outcomes by:<br>&#8211; replacing unmanaged AI with approved alternatives<br>&#8211; applying controls where risk is highest<br>&#8211; enabling safe usage rather than restricting everything<br>The objective is not elimination.<br>It is controlled adoption.</p>
 
 </div>
 </div>
-<div id="faq-question-1780246356597" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1780246356597">
 <h3 class="rank-math-question ">Do I need both app control and data protection?</h3>
 <div class="rank-math-answer ">
 
-<p>Yes.<br />This is critical.<br />&#8211; App controls determine where data can go<br />&#8211; Data controls determine what data can be shared<br />If you only implement one, the risk remains.</p>
+<p>Yes.<br>This is critical.<br>&#8211; App controls determine where data can go<br>&#8211; Data controls determine what data can be shared<br>If you only implement one, the risk remains.</p>
 
 </div>
 </div>
@@ -3922,7 +3922,7 @@ We can block, control and enable
 
 
 
-<p class="has-custom-css wp-custom-css-467cfdc5 wp-block-paragraph">Nikki Chapple is a dual Microsoft MVP (Microsoft 365 and Security) and Principal Cloud Architect at CloudWay, helping enterprises reduce data exposure, prevent data loss, and manage AI risk across Microsoft 365. <a href="https://nikkichapple.com/about-nikki-chapple/">More about Nikki</a>.</p>
+<p class="has-custom-css wp-block-paragraph">Nikki Chapple is a dual Microsoft MVP (Microsoft 365 and Security) and Principal Cloud Architect at CloudWay, helping enterprises reduce data exposure, prevent data loss, and manage AI risk across Microsoft 365. <a href="https://nikkichapple.com/about-nikki-chapple/">More about Nikki</a>.</p>
 
 
 
@@ -4933,9 +4933,9 @@ We can block, control and enable
 <h2 id="frequently-asked-questions" class="wp-block-heading">Frequently Asked Questions</h2>
 
 
-<div id="rank-math-faq" class="rank-math-block">
+<div class="rank-math-block" id="rank-math-faq">
 <div class="rank-math-list ">
-<div id="faq-question-1778954585524" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778954585524">
 <h3 class="rank-math-question ">What are Microsoft Purview container sensitivity labels?</h3>
 <div class="rank-math-answer ">
 
@@ -4943,7 +4943,7 @@ We can block, control and enable
 
 </div>
 </div>
-<div id="faq-question-1778954598659" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778954598659">
 <h3 class="rank-math-question ">Why are container sensitivity labels important for Microsoft 365 Copilot?</h3>
 <div class="rank-math-answer ">
 
@@ -4951,7 +4951,7 @@ We can block, control and enable
 
 </div>
 </div>
-<div id="faq-question-1778954667657" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778954667657">
 <h3 class="rank-math-question ">Do container sensitivity labels protect files and emails?</h3>
 <div class="rank-math-answer ">
 
@@ -4959,7 +4959,7 @@ We can block, control and enable
 
 </div>
 </div>
-<div id="faq-question-1778954676921" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778954676921">
 <h3 class="rank-math-question ">How do container sensitivity labels reduce oversharing risk?</h3>
 <div class="rank-math-answer ">
 
@@ -4967,7 +4967,7 @@ We can block, control and enable
 
 </div>
 </div>
-<div id="faq-question-1778954686740" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778954686740">
 <h3 class="rank-math-question ">Can you apply sensitivity labels to existing Microsoft 365 Groups, Microsoft Teams and SharePoint sites?</h3>
 <div class="rank-math-answer ">
 
@@ -4975,7 +4975,7 @@ We can block, control and enable
 
 </div>
 </div>
-<div id="faq-question-1778954698634" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778954698634">
 <h3 class="rank-math-question ">Do sensitivity labels remove existing guest access?</h3>
 <div class="rank-math-answer ">
 
@@ -4983,7 +4983,7 @@ We can block, control and enable
 
 </div>
 </div>
-<div id="faq-question-1778954714631" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778954714631">
 <h3 class="rank-math-question ">Do I need to restrict who can create Microsoft 365 Groups, Microsoft Teams and SharePoint sites to control oversharing?</h3>
 <div class="rank-math-answer ">
 
@@ -4991,7 +4991,7 @@ We can block, control and enable
 
 </div>
 </div>
-<div id="faq-question-1778954720588" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778954720588">
 <h3 class="rank-math-question ">Where should I start when applying container sensitivity labels at scale?</h3>
 <div class="rank-math-answer ">
 
@@ -5070,7 +5070,7 @@ We can block, control and enable
 
 
 
-<p class="has-custom-css wp-custom-css-467cfdc5 wp-block-paragraph">Nikki Chapple is a dual Microsoft MVP (Microsoft 365 and Security) and Principal Cloud Architect at CloudWay, helping enterprises reduce data exposure, prevent data loss, and manage AI risk across Microsoft 365. <a href="https://nikkichapple.com/about-nikki-chapple/">More about Nikki</a>.</p>
+<p class="has-custom-css wp-block-paragraph">Nikki Chapple is a dual Microsoft MVP (Microsoft 365 and Security) and Principal Cloud Architect at CloudWay, helping enterprises reduce data exposure, prevent data loss, and manage AI risk across Microsoft 365. <a href="https://nikkichapple.com/about-nikki-chapple/">More about Nikki</a>.</p>
 
 
 
@@ -5101,7 +5101,7 @@ We can block, control and enable
 		<category><![CDATA[Shadow AI]]></category>
 		<guid isPermaLink="false">https://nikkichapple.com/?p=3375</guid>
 
-					<description><![CDATA[Organisations adopting Microsoft 365 Copilot and generative AI are facing a common challenge. Data is no longer static. It is constantly moving, reused, and now being surfaced and generated by AI. This changes the risk profile. The questions I hear most often are: This guide builds on my ECS 2026 session and focuses on the &#8230;<br><a href="https://nikkichapple.com/microsoft-purview-dlp-copilot-genai-setup-guide/" class="more-link pen_element_default pen_icon_arrow_double">Read More</a>]]></description>
+					<description><![CDATA[Organisations adopting Microsoft 365 Copilot and generative AI are facing a common challenge. Data is no longer static. It is constantly moving, reused, and now being surfaced and generated by AI. This changes the risk profile. The questions I hear most often are: What are the real data security risks with AI? Which controls actually &#8230;<br><a href="https://nikkichapple.com/microsoft-purview-dlp-copilot-genai-setup-guide/" class="more-link pen_element_default pen_icon_arrow_double">Read More</a>]]></description>
 										<content:encoded><![CDATA[
 <p class="wp-block-paragraph">Organisations adopting Microsoft 365 Copilot and generative AI are facing a common challenge. Data is no longer static. It is constantly moving, reused, and now being surfaced and generated by AI.</p>
 
@@ -6618,69 +6618,69 @@ DLP Action: Audit or r
 <h2 class="wp-block-heading" id="frequently-asked-questions">Frequently Asked Questions</h2>
 
 
-<div id="rank-math-faq" class="rank-math-block">
+<div class="rank-math-block" id="rank-math-faq">
 <div class="rank-math-list ">
-<div id="faq-question-1778877472240" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778877472240">
 <h3 class="rank-math-question ">What is Microsoft Purview DLP for Copilot?</h3>
 <div class="rank-math-answer ">
 
-<p>Microsoft Purview Data Loss Prevention (DLP) helps organisations prevent sensitive data from being exposed through Microsoft 365 Copilot.<br />It enables you to:<br />Block sensitive data in prompts<br />Restrict access to sensitive content<br />Control how data is used in AI responses</p>
+<p>Microsoft Purview Data Loss Prevention (DLP) helps organisations prevent sensitive data from being exposed through Microsoft 365 Copilot.<br>It enables you to:<br>Block sensitive data in prompts<br>Restrict access to sensitive content<br>Control how data is used in AI responses</p>
 
 </div>
 </div>
-<div id="faq-question-1778877513805" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778877513805">
 <h3 class="rank-math-question ">Can Microsoft 365 Copilot leak sensitive data?</h3>
 <div class="rank-math-answer ">
 
-<p>Yes, but not because Copilot bypasses security.<br />Copilot respects existing Microsoft 365 permissions. If sensitive data is already accessible, Copilot can surface and summarise it.<br /><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> The real risk is existing oversharing, not Copilot itself.</p>
+<p>Yes, but not because Copilot bypasses security.<br>Copilot respects existing Microsoft 365 permissions. If sensitive data is already accessible, Copilot can surface and summarise it.<br><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> The real risk is existing oversharing, not Copilot itself.</p>
 
 </div>
 </div>
-<div id="faq-question-1778877537301" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778877537301">
 <h3 class="rank-math-question ">What is the biggest risk when deploying Copilot?</h3>
 <div class="rank-math-answer ">
 
-<p>The biggest risk is oversharing.<br />Most environments already contain excessive permissions, legacy SharePoint access, and broadly shared content. Copilot makes that data easier to find and use.<br /><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> In practice, oversharing is the single largest risk before Copilot is even enabled.</p>
+<p>The biggest risk is oversharing.<br>Most environments already contain excessive permissions, legacy SharePoint access, and broadly shared content. Copilot makes that data easier to find and use.<br><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> In practice, oversharing is the single largest risk before Copilot is even enabled.</p>
 
 </div>
 </div>
-<div id="faq-question-1778877551770" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778877551770">
 <h3 class="rank-math-question ">How do you prevent data leakage in Microsoft 365 Copilot?</h3>
 <div class="rank-math-answer ">
 
-<p>You need layered controls:<br />1 Block sensitive prompts using DLP<br />2 Restrict access to labelled content<br />3 Review and remediate oversharing<br /><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Start with prompt protection, then expand to classification and governance.</p>
+<p>You need layered controls:<br>1 Block sensitive prompts using DLP<br>2 Restrict access to labelled content<br>3 Review and remediate oversharing<br><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Start with prompt protection, then expand to classification and governance.</p>
 
 </div>
 </div>
-<div id="faq-question-1778877564302" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778877564302">
 <h3 class="rank-math-question ">How do you stop users sending data to ChatGPT or other AI tools?</h3>
 <div class="rank-math-answer ">
 
-<p>Use Endpoint DLP and browser controls to restrict data leaving managed devices.<br />Key controls include:<br />1 Blocking paste and upload to generative AI websites<br />2 Restricting uploads based on sensitivity labels<br />3 Applying browser-level protection<br /><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Without these controls, users can bypass Copilot protections.</p>
+<p>Use Endpoint DLP and browser controls to restrict data leaving managed devices.<br>Key controls include:<br>1 Blocking paste and upload to generative AI websites<br>2 Restricting uploads based on sensitivity labels<br>3 Applying browser-level protection<br><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Without these controls, users can bypass Copilot protections.</p>
 
 </div>
 </div>
-<div id="faq-question-1778877576244" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778877576244">
 <h3 class="rank-math-question ">Do you need both sensitivity labels and SITs?</h3>
 <div class="rank-math-answer ">
 
-<p>Yes.<br />Sensitive Information Types detect patterns such as PII and financial data<br />Sensitivity labels reflect business context<br /><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> You need both for effective and reliable coverage.</p>
+<p>Yes.<br>Sensitive Information Types detect patterns such as PII and financial data<br>Sensitivity labels reflect business context<br><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> You need both for effective and reliable coverage.</p>
 
 </div>
 </div>
-<div id="faq-question-1778877875606" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778877875606">
 <h3 class="rank-math-question ">Should DLP policies be deployed in block mode immediately?</h3>
 <div class="rank-math-answer ">
 
-<p>No.<br />Best practice is to:<br />1 Start in audit mode<br />2 Use pilot groups<br />3 Tune policies<br />4 Move to block gradually<br /><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Deploying too quickly often leads to false positives and user frustration.</p>
+<p>No.<br>Best practice is to:<br>1 Start in audit mode<br>2 Use pilot groups<br>3 Tune policies<br>4 Move to block gradually<br><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Deploying too quickly often leads to false positives and user frustration.</p>
 
 </div>
 </div>
-<div id="faq-question-1778877590783" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778877590783">
 <h3 class="rank-math-question ">Where should I start with Microsoft Purview DLP?</h3>
 <div class="rank-math-answer ">
 
-<p><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Block sensitive prompts in Copilot<br />Then:<br />Start with Control 1:<br /><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Block sensitive prompts in Copilot<br />Then:<br />1 Validate behaviour<br />2 Improve classification<br />3 Expand to Endpoint DLP<br />4 Add browser-level controls<br /><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> You can reduce risk quickly without overengineering your environment.</p>
+<p><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Block sensitive prompts in Copilot<br>Then:<br>Start with Control 1:<br><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Block sensitive prompts in Copilot<br>Then:<br>1 Validate behaviour<br>2 Improve classification<br>3 Expand to Endpoint DLP<br>4 Add browser-level controls<br><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> You can reduce risk quickly without overengineering your environment.</p>
 
 </div>
 </div>
@@ -6791,7 +6791,7 @@ DLP Action: Audit or r
 
 
 
-<p class="has-custom-css wp-custom-css-467cfdc5 wp-block-paragraph">Nikki Chapple is a dual Microsoft MVP (Microsoft 365 and Security) and Principal Cloud Architect at CloudWay, helping enterprises reduce data exposure, prevent data loss, and manage AI risk across Microsoft 365. <a href="https://nikkichapple.com/about-nikki-chapple/">More about Nikki</a>.</p>
+<p class="has-custom-css wp-block-paragraph">Nikki Chapple is a dual Microsoft MVP (Microsoft 365 and Security) and Principal Cloud Architect at CloudWay, helping enterprises reduce data exposure, prevent data loss, and manage AI risk across Microsoft 365. <a href="https://nikkichapple.com/about-nikki-chapple/">More about Nikki</a>.</p>
 
 
 
@@ -7771,9 +7771,9 @@ DLP Action: Audit or r
 <h2 id="frequently-asked-questions-faq" class="wp-block-heading">Frequently Asked Questions (FAQ)</h2>
 
 
-<div id="rank-math-faq" class="rank-math-block">
+<div class="rank-math-block" id="rank-math-faq">
 <div class="rank-math-list ">
-<div id="faq-question-1778879938433" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778879938433">
 <h3 class="rank-math-question ">What are Microsoft Purview container sensitivity labels?</h3>
 <div class="rank-math-answer ">
 
@@ -7781,7 +7781,7 @@ DLP Action: Audit or r
 
 </div>
 </div>
-<div id="faq-question-1778895558003" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778895558003">
 <h3 class="rank-math-question ">Why are container sensitivity labels important for Microsoft 365 Copilot?</h3>
 <div class="rank-math-answer ">
 
@@ -7789,7 +7789,7 @@ DLP Action: Audit or r
 
 </div>
 </div>
-<div id="faq-question-1778879950400" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778879950400">
 <h3 class="rank-math-question ">Do container sensitivity labels protect files and emails?</h3>
 <div class="rank-math-answer ">
 
@@ -7797,7 +7797,7 @@ DLP Action: Audit or r
 
 </div>
 </div>
-<div id="faq-question-1778879951360" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778879951360">
 <h3 class="rank-math-question ">How do container sensitivity labels reduce Copilot oversharing?</h3>
 <div class="rank-math-answer ">
 
@@ -7805,7 +7805,7 @@ DLP Action: Audit or r
 
 </div>
 </div>
-<div id="faq-question-1778879953055" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778879953055">
 <h3 class="rank-math-question ">Do I need to restrict who can create Teams to control oversharing?</h3>
 <div class="rank-math-answer ">
 
@@ -7813,7 +7813,7 @@ DLP Action: Audit or r
 
 </div>
 </div>
-<div id="faq-question-1778879953781" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778879953781">
 <h3 class="rank-math-question ">Where should I start with container sensitivity labels?</h3>
 <div class="rank-math-answer ">
 
@@ -7858,7 +7858,7 @@ DLP Action: Audit or r
 
 
 
-<p class="has-custom-css wp-custom-css-467cfdc5 wp-block-paragraph">Nikki Chapple is a dual Microsoft MVP (Microsoft 365 and Security) and Principal Cloud Architect at CloudWay, helping enterprises reduce data exposure, prevent data loss, and manage AI risk across Microsoft 365. <a href="https://nikkichapple.com/about-nikki-chapple/">More about Nikki</a>.</p>
+<p class="has-custom-css wp-block-paragraph">Nikki Chapple is a dual Microsoft MVP (Microsoft 365 and Security) and Principal Cloud Architect at CloudWay, helping enterprises reduce data exposure, prevent data loss, and manage AI risk across Microsoft 365. <a href="https://nikkichapple.com/about-nikki-chapple/">More about Nikki</a>.</p>
 
 
 
@@ -9429,104 +9429,104 @@ DLP Action: Audit or r
 </blockquote>
 
 
-<div id="rank-math-faq" class="rank-math-block">
+<div class="rank-math-block" id="rank-math-faq">
 <div class="rank-math-list ">
-<div id="faq-question-1778937517279" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778937517279">
 <h3 class="rank-math-question ">What are Microsoft Purview container sensitivity labels?</h3>
 <div class="rank-math-answer ">
 
-<p>Microsoft Purview container sensitivity labels are sensitivity labels configured for <strong>Groups and sites</strong> that apply collaboration and access controls to:<br />&#8211; Microsoft Teams<br />&#8211; Microsoft 365 Groups<br />&#8211; SharePoint sites<br />These labels enforce settings such as privacy, guest access, and sharing behaviour across the entire workspace.<br /><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> They are designed to control <strong>how people collaborate</strong>, not to protect individual files.</p>
+<p>Microsoft Purview container sensitivity labels are sensitivity labels configured for <strong>Groups and sites</strong> that apply collaboration and access controls to:<br>&#8211; Microsoft Teams<br>&#8211; Microsoft 365 Groups<br>&#8211; SharePoint sites<br>These labels enforce settings such as privacy, guest access, and sharing behaviour across the entire workspace.<br><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> They are designed to control <strong>how people collaborate</strong>, not to protect individual files.</p>
 
 </div>
 </div>
-<div id="faq-question-1778937109952" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778937109952">
 <h3 class="rank-math-question ">What is sensitivity labeling for containers in Microsoft 365?</h3>
 <div class="rank-math-answer ">
 
-<p>Sensitivity labelling for containers refers to applying labels to <strong>collaboration workspaces</strong>, including:<br />&#8211; Microsoft Teams<br />&#8211; Microsoft 365 Groups<br />&#8211; SharePoint sites</p>
-<p>These labels enforce governance controls such as:<br />&#8211; Workspace privacy (Public or Private)<br />&#8211; Guest access permissions<br />&#8211; External sharing configuration<br />&#8211; Unmanaged device access<br />&#8211; Conditional Access enforcement</p>
+<p>Sensitivity labelling for containers refers to applying labels to <strong>collaboration workspaces</strong>, including:<br>&#8211; Microsoft Teams<br>&#8211; Microsoft 365 Groups<br>&#8211; SharePoint sites</p>
+<p>These labels enforce governance controls such as:<br>&#8211; Workspace privacy (Public or Private)<br>&#8211; Guest access permissions<br>&#8211; External sharing configuration<br>&#8211; Unmanaged device access<br>&#8211; Conditional Access enforcement</p>
 <p><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Container labelling allows organisations to apply <strong>risk-based collaboration controls consistently</strong>, rather than relying on manual decisions.</p>
 
 </div>
 </div>
-<div id="faq-question-1778937129458" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778937129458">
 <h3 class="rank-math-question ">What are the types of sensitivity labels?</h3>
 <div class="rank-math-answer ">
 
 <p>Microsoft Purview sensitivity labels support two primary types:</p>
-<p><strong>Item sensitivity labels</strong><br />&#8211; Applied to files and emails to provide:<br />&#8211; Encryption<br />&#8211; Content markings (headers, footers, watermarks)<br />&#8211; Auto-labelling</p>
-<p><strong>Container sensitivity labels</strong><br />&#8211; Applied to Microsoft Teams, Microsoft 365 Groups, and SharePoint sites to control:<br />Access<br />&#8211; Guest collaboration<br />&#8211; External sharing<br />&#8211; Workspace configuration</p>
+<p><strong>Item sensitivity labels</strong><br>&#8211; Applied to files and emails to provide:<br>&#8211; Encryption<br>&#8211; Content markings (headers, footers, watermarks)<br>&#8211; Auto-labelling</p>
+<p><strong>Container sensitivity labels</strong><br>&#8211; Applied to Microsoft Teams, Microsoft 365 Groups, and SharePoint sites to control:<br>Access<br>&#8211; Guest collaboration<br>&#8211; External sharing<br>&#8211; Workspace configuration</p>
 <p><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> In practice, organisations need <strong>both</strong> to deliver complete Microsoft 365 data protection and governance.</p>
 
 </div>
 </div>
-<div id="faq-question-1778937123924" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778937123924">
 <h3 class="rank-math-question ">How do Microsoft sensitivity labels work?</h3>
 <div class="rank-math-answer ">
 
-<p>Microsoft sensitivity labels work by applying <strong>policy-enforced protections and controls</strong> based on how data or collaboration workspaces should be used.<br />At a high level:</p>
-<p><strong>Item labels</strong> protect content directly<br />&#8211; (e.g. encrypt a document or apply a watermark)</p>
-<p><strong>Container labels</strong> control how people collaborate<br />&#8211; (e.g. restrict guest access or external sharing)<br />&#8211; Once a label is applied, Microsoft automatically enforces the configured settings across:<br />&#8211; Microsoft 365 apps<br />&#8211; SharePoint and OneDrive<br />&#8211; Microsoft Teams<br />&#8211; Microsoft Entra integration (for Conditional Access scenarios)</p>
+<p>Microsoft sensitivity labels work by applying <strong>policy-enforced protections and controls</strong> based on how data or collaboration workspaces should be used.<br>At a high level:</p>
+<p><strong>Item labels</strong> protect content directly<br>&#8211; (e.g. encrypt a document or apply a watermark)</p>
+<p><strong>Container labels</strong> control how people collaborate<br>&#8211; (e.g. restrict guest access or external sharing)<br>&#8211; Once a label is applied, Microsoft automatically enforces the configured settings across:<br>&#8211; Microsoft 365 apps<br>&#8211; SharePoint and OneDrive<br>&#8211; Microsoft Teams<br>&#8211; Microsoft Entra integration (for Conditional Access scenarios)</p>
 <p><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> The key principle: labels translate <strong>policy into enforced controls</strong>, not just classification.</p>
 
 </div>
 </div>
-<div id="faq-question-1778937679043" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778937679043">
 <h3 class="rank-math-question ">Do container labels apply to files in Teams and SharePoint?</h3>
 <div class="rank-math-answer ">
 
-<p>No. Files stored in labelled Teams, Groups, or SharePoint sites <strong>do not inherit the container label</strong>.<br />If you need:<br />&#8211; Encryption<br />&#8211; Watermarks<br />&#8211; Auto-labelling<br />…you must use <strong>item-level sensitivity labels</strong>.<br /><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Container labels govern access to the workspace, not the content inside it.</p>
+<p>No. Files stored in labelled Teams, Groups, or SharePoint sites <strong>do not inherit the container label</strong>.<br>If you need:<br>&#8211; Encryption<br>&#8211; Watermarks<br>&#8211; Auto-labelling<br>…you must use <strong>item-level sensitivity labels</strong>.<br><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Container labels govern access to the workspace, not the content inside it.</p>
 
 </div>
 </div>
-<div id="faq-question-1778937723280" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778937723280">
 <h3 class="rank-math-question ">Can container sensitivity labels control guest access in Teams?</h3>
 <div class="rank-math-answer ">
 
-<p>Yes. Container sensitivity labels include settings for <strong>external user access (Entra B2B guest access)</strong>.<br />This allows you to:<br />&#8211; Allow guest access for specific collaboration scenarios<br />&#8211; Block guest access for sensitive workspaces<br /><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> This enables consistent, risk-based control of external collaboration.</p>
+<p>Yes. Container sensitivity labels include settings for <strong>external user access (Entra B2B guest access)</strong>.<br>This allows you to:<br>&#8211; Allow guest access for specific collaboration scenarios<br>&#8211; Block guest access for sensitive workspaces<br><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> This enables consistent, risk-based control of external collaboration.</p>
 
 </div>
 </div>
-<div id="faq-question-1778937753152" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778937753152">
 <h3 class="rank-math-question ">Can container sensitivity labels restrict external sharing from SharePoint sites?</h3>
 <div class="rank-math-answer ">
 
-<p>Yes. Container sensitivity labels can enforce <strong>external sharing policies</strong> for labelled SharePoint sites.<br />This includes controlling:<br />&#8211; Whether external sharing is allowed<br />&#8211; Whether new guests can be invited<br />&#8211; The scope of sharing links<br /><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> This helps standardise sharing behaviour across Microsoft 365.</p>
+<p>Yes. Container sensitivity labels can enforce <strong>external sharing policies</strong> for labelled SharePoint sites.<br>This includes controlling:<br>&#8211; Whether external sharing is allowed<br>&#8211; Whether new guests can be invited<br>&#8211; The scope of sharing links<br><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> This helps standardise sharing behaviour across Microsoft 365.</p>
 
 </div>
 </div>
-<div id="faq-question-1778937799707" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778937799707">
 <h3 class="rank-math-question ">Can container sensitivity labels integrate with Conditional Access?</h3>
 <div class="rank-math-answer ">
 
-<p>Yes. Container sensitivity labels integrate with <strong>Microsoft Entra Conditional Access</strong>.<br />This enables:<br />&#8211; Unmanaged device restrictions<br />&#8211; Authentication contexts<br />&#8211; Session controls<br />&#8211; MFA enforcement<br /><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/26a0.png" alt="⚠" class="wp-smiley" style="height: 1em; max-height: 1em;" /> These controls only work correctly when Conditional Access is configured.</p>
+<p>Yes. Container sensitivity labels integrate with <strong>Microsoft Entra Conditional Access</strong>.<br>This enables:<br>&#8211; Unmanaged device restrictions<br>&#8211; Authentication contexts<br>&#8211; Session controls<br>&#8211; MFA enforcement<br><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/26a0.png" alt="⚠" class="wp-smiley" style="height: 1em; max-height: 1em;" /> These controls only work correctly when Conditional Access is configured.</p>
 
 </div>
 </div>
-<div id="faq-question-1778937830426" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778937830426">
 <h3 class="rank-math-question ">Do I need PowerShell to configure everything?</h3>
 <div class="rank-math-answer ">
 
-<p>No. Most configuration can be completed in the <strong>Microsoft Purview portal</strong>.<br />However, Microsoft documents that some SharePoint-specific settings require PowerShell, including:<br />&#8211; Default sharing link behaviour<br />&#8211; Default sharing permissions<br />&#8211; Site sharing restrictions<br /><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> PowerShell is typically needed for <strong>advanced governance scenarios</strong>.</p>
+<p>No. Most configuration can be completed in the <strong>Microsoft Purview portal</strong>.<br>However, Microsoft documents that some SharePoint-specific settings require PowerShell, including:<br>&#8211; Default sharing link behaviour<br>&#8211; Default sharing permissions<br>&#8211; Site sharing restrictions<br><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> PowerShell is typically needed for <strong>advanced governance scenarios</strong>.</p>
 
 </div>
 </div>
-<div id="faq-question-1778937104989" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778937104989">
 <h3 class="rank-math-question ">Where to find sensitivity labels in Purview?</h3>
 <div class="rank-math-answer ">
 
-<p>Sensitivity labels are managed in the <strong>Microsoft Purview portal</strong>:<br /><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> https://purview.microsoft.com</p>
-<p>Navigate to:<br /><strong>Information Protection → Labels</strong><br />From here, you can:<br />&#8211;  Create new sensitivity labels<br />&#8211;  Edit existing labels<br />&#8211;  Configure label settings<br />&#8211;  Define scopes (Files, Emails, Groups and sites)</p>
-<p>To make labels available for use, you must also:<br /><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Publish them via a <strong>label policy</strong><br /><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Without publishing, users and admins will not be able to apply the labels.</p>
+<p>Sensitivity labels are managed in the <strong>Microsoft Purview portal</strong>:<br><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> https://purview.microsoft.com</p>
+<p>Navigate to:<br><strong>Information Protection → Labels</strong><br>From here, you can:<br>&#8211;  Create new sensitivity labels<br>&#8211;  Edit existing labels<br>&#8211;  Configure label settings<br>&#8211;  Define scopes (Files, Emails, Groups and sites)</p>
+<p>To make labels available for use, you must also:<br><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Publish them via a <strong>label policy</strong><br><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Without publishing, users and admins will not be able to apply the labels.</p>
 
 </div>
 </div>
-<div id="faq-question-1778937367688" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1778937367688">
 <h3 class="rank-math-question ">How do container sensitivity labels help reduce Copilot oversharing?</h3>
 <div class="rank-math-answer ">
 
-<p>Microsoft 365 Copilot operates within existing permissions.<br />That means it can only surface content users already have access to.</p>
-<p>Container sensitivity labels reduce oversharing risk by:<br />&#8211; Restricting access at the workspace level<br />&#8211; Controlling guest access and sharing <br />&#8211; Limiting exposure before content is created<br />&#8211; Enforcing least-privilege collaboration</p>
+<p>Microsoft 365 Copilot operates within existing permissions.<br>That means it can only surface content users already have access to.</p>
+<p>Container sensitivity labels reduce oversharing risk by:<br>&#8211; Restricting access at the workspace level<br>&#8211; Controlling guest access and sharing <br>&#8211; Limiting exposure before content is created<br>&#8211; Enforcing least-privilege collaboration</p>
 <p><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" alt="✅" class="wp-smiley" style="height: 1em; max-height: 1em;" /> If access is controlled correctly, Copilot exposure is controlled correctly.</p>
 
 </div>
@@ -9730,7 +9730,7 @@ DLP Action: Audit or r
 
 
 
-<p class="has-custom-css wp-custom-css-467cfdc5 wp-block-paragraph">Nikki Chapple is a dual Microsoft MVP (Microsoft 365 and Security) and Principal Cloud Architect at CloudWay, helping enterprises reduce data exposure, prevent data loss, and manage AI risk across Microsoft 365. <a href="https://nikkichapple.com/about-nikki-chapple/">More about Nikki</a>.</p>
+<p class="has-custom-css wp-block-paragraph">Nikki Chapple is a dual Microsoft MVP (Microsoft 365 and Security) and Principal Cloud Architect at CloudWay, helping enterprises reduce data exposure, prevent data loss, and manage AI risk across Microsoft 365. <a href="https://nikkichapple.com/about-nikki-chapple/">More about Nikki</a>.</p>
 
 
 
@@ -10531,17 +10531,17 @@ End of retention - Enter deletion pipeline (subject to retention/holds)
 <h2 class="wp-block-heading">FAQ: Ex-Employee OneDrive retention</h2>
 
 
-<div id="rank-math-faq" class="rank-math-block">
+<div class="rank-math-block" id="rank-math-faq">
 <div class="rank-math-list ">
-<div id="faq-question-1770409159508" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1770409159508">
 <h3 class="rank-math-question ">Does archived OneDrive data still count as personal data?</h3>
 <div class="rank-math-answer ">
 
-<p>Yes. Archived OneDrive data remains personal data under GDPR because it is preserved, discoverable, and recoverable (subject to configuration).<br />Inaccessibility does <strong>not</strong> remove regulatory obligations.</p>
+<p>Yes. Archived OneDrive data remains personal data under GDPR because it is preserved, discoverable, and recoverable (subject to configuration).<br>Inaccessibility does <strong>not</strong> remove regulatory obligations.</p>
 
 </div>
 </div>
-<div id="faq-question-1770572665822" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1770572665822">
 <h3 class="rank-math-question ">Did Microsoft fix indefinite OneDrive retention in January 2025?</h3>
 <div class="rank-math-answer ">
 
@@ -10549,7 +10549,7 @@ End of retention - Enter deletion pipeline (subject to retention/holds)
 
 </div>
 </div>
-<div id="faq-question-1770572681977" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1770572681977">
 <h3 class="rank-math-question "><strong>What is now the biggest cause of indefinite OneDrive retention?</strong></h3>
 <div class="rank-math-answer ">
 
@@ -10557,7 +10557,7 @@ End of retention - Enter deletion pipeline (subject to retention/holds)
 
 </div>
 </div>
-<div id="faq-question-1770569883840" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1770569883840">
 <h3 class="rank-math-question ">Does eDiscovery Require Restoring Archived OneDrives?</h3>
 <div class="rank-math-answer ">
 
@@ -10565,7 +10565,7 @@ End of retention - Enter deletion pipeline (subject to retention/holds)
 
 </div>
 </div>
-<div id="faq-question-1770326629801" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1770326629801">
 <h3 class="rank-math-question "><strong>Why Not Rely On Backups Instead Of Retention Policies?</strong></h3>
 <div class="rank-math-answer ">
 
@@ -10573,15 +10573,15 @@ End of retention - Enter deletion pipeline (subject to retention/holds)
 
 </div>
 </div>
-<div id="faq-question-1770409225038" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1770409225038">
 <h3 class="rank-math-question ">Who should own decisions about ex-employee OneDrive retention?</h3>
 <div class="rank-math-answer ">
 
-<p>This should be a <strong>joint decision</strong> between Legal / Privacy, Information Security and IT / Microsoft 365 administrators.<br />Leaving it solely to technical teams often results in silent over-retention.</p>
+<p>This should be a <strong>joint decision</strong> between Legal / Privacy, Information Security and IT / Microsoft 365 administrators.<br>Leaving it solely to technical teams often results in silent over-retention.</p>
 
 </div>
 </div>
-<div id="faq-question-1770326672676" class="rank-math-list-item">
+<div class="rank-math-list-item" id="faq-question-1770326672676">
 <h3 class="rank-math-question "><strong><strong>What is the single most important action to take?</strong></strong></h3>
 <div class="rank-math-answer ">
 
@@ -10664,7 +10664,7 @@ End of retention - Enter deletion pipeline (subject to retention/holds)
 
 
 
-<p class="has-custom-css wp-custom-css-467cfdc5 wp-block-paragraph">Nikki Chapple is a dual Microsoft MVP (Microsoft 365 and Security) and Principal Cloud Architect at CloudWay, helping enterprises reduce data exposure, prevent data loss, and manage AI risk across Microsoft 365. <a href="https://nikkichapple.com/about-nikki-chapple/">More about Nikki</a>.</p>
+<p class="has-custom-css wp-block-paragraph">Nikki Chapple is a dual Microsoft MVP (Microsoft 365 and Security) and Principal Cloud Architect at CloudWay, helping enterprises reduce data exposure, prevent data loss, and manage AI risk across Microsoft 365. <a href="https://nikkichapple.com/about-nikki-chapple/">More about Nikki</a>.</p>
 
 
 
