@@ -12,7 +12,7 @@
 	<atom:link href="https://jimtalks.co.uk/feed/" rel="self" type="application/rss+xml" />
 	<link>https://jimtalks.co.uk</link>
 	<description>Building trusted data foundations that make AI and agents work securely &#124; AI &#38; Agent Governance &#124; Microsoft Purview</description>
-	<lastBuildDate>Fri, 04 Dec 2026 08:39:27 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 10 Dec 2026 20:06:11 +0000</lastBuildDate>
 	<language>en-GB</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,498 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">256663161</site>	<item>
+		<title>🚨 Microsoft Purview is expanding DLP and auto-labelling to third-party applications &#8211; What you need to know</title>
+		<link>https://jimtalks.co.uk/2026/12/10/%f0%9f%9a%a8-microsoft-purview-is-expanding-dlp-and-auto-labelling-to-third-party-applications-what-you-need-to-know/</link>
+					<comments>https://jimtalks.co.uk/2026/12/10/%f0%9f%9a%a8-microsoft-purview-is-expanding-dlp-and-auto-labelling-to-third-party-applications-what-you-need-to-know/#respond</comments>
+		
+		<dc:creator><![CDATA[JimTalksGovernance]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 20:06:11 +0000</pubDate>
+				<category><![CDATA[Microsoft]]></category>
+		<guid isPermaLink="false">https://jimtalks.co.uk/?p=480</guid>
+
+					<description><![CDATA[Microsoft Purview is continuing to expand its data protection capabilities beyond the Microsoft 365 ecosystem. Message Centre update MC1449180, associated with Microsoft 365 Roadmap ID 568075, introduces Data Loss Prevention (DLP) and Information Protection auto-labelling support for selected non-Microsoft applications. This is an interesting development for organisations that use a mixture of Microsoft and third-party [&#8230;]]]></description>
+										<content:encoded><![CDATA[
+<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/12/10/%f0%9f%9a%a8-microsoft-purview-is-expanding-dlp-and-auto-labelling-to-third-party-applications-what-you-need-to-know/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-1 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" fetchpriority="high" decoding="async" width="1024" height="576" data-attachment-id="481" data-permalink="https://jimtalks.co.uk/2026/12/10/%f0%9f%9a%a8-microsoft-purview-is-expanding-dlp-and-auto-labelling-to-third-party-applications-what-you-need-to-know/microsoft-purview_-unified-data-protection/" data-orig-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Microsoft-Purview_-Unified-Data-Protection.png?fit=1672%2C941&amp;ssl=1" data-orig-size="1672,941" data-comments-opened="1" data-image-title="Microsoft Purview_ Unified Data Protection" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Microsoft-Purview_-Unified-Data-Protection.png?fit=1024%2C576&amp;ssl=1" data-id="481" src="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Microsoft-Purview_-Unified-Data-Protection.png?resize=1024%2C576&#038;ssl=1" alt="" class="wp-image-481" srcset="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Microsoft-Purview_-Unified-Data-Protection.png?resize=1024%2C576&amp;ssl=1 1024w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Microsoft-Purview_-Unified-Data-Protection.png?resize=300%2C169&amp;ssl=1 300w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Microsoft-Purview_-Unified-Data-Protection.png?resize=768%2C432&amp;ssl=1 768w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Microsoft-Purview_-Unified-Data-Protection.png?resize=1536%2C864&amp;ssl=1 1536w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Microsoft-Purview_-Unified-Data-Protection.png?w=1672&amp;ssl=1 1672w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
+</figure>
+
+
+
+<p class="wp-block-paragraph"><strong>Microsoft Purview</strong> is continuing to expand its data protection capabilities beyond the Microsoft 365 ecosystem.</p>
+
+
+
+<p class="wp-block-paragraph">Message Centre update <strong>MC1449180</strong>, associated with Microsoft 365 Roadmap ID <strong>568075</strong>, introduces Data Loss Prevention (DLP) and Information Protection auto-labelling support for selected non-Microsoft applications.</p>
+
+
+
+<p class="wp-block-paragraph">This is an interesting development for organisations that use a mixture of Microsoft and third-party SaaS platforms. It moves Purview closer to being a central place to manage data protection across a wider range of enterprise applications.</p>
+
+
+
+<p class="wp-block-paragraph">But there are some important details around supported applications, licensing, integration and rollout dates that administrators need to understand.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>What&#8217;s changing?</strong></p>
+
+
+
+<p class="wp-block-paragraph">Microsoft Purview will introduce dedicated application locations for supported non-Microsoft services.</p>
+
+
+
+<p class="wp-block-paragraph">The capabilities will use existing <strong>Microsoft Defender for Cloud Apps connectors</strong> to connect these applications to Purview.</p>
+
+
+
+<p class="wp-block-paragraph">Once connected, administrators will be able to create and manage DLP and auto-labelling policies directly within Microsoft Purview.</p>
+
+
+
+<p class="wp-block-paragraph">The aim is to extend Microsoft&#8217;s classification and protection capabilities to data stored in supported third-party applications, rather than limiting those controls to Microsoft 365 locations.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>Which applications are supported?</strong></p>
+
+
+
+<p class="wp-block-paragraph">The supported applications differ depending on the capability.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>DLP support:</strong></p>
+
+
+
+<ul class="wp-block-list">
+<li>Google Workspace</li>
+
+
+
+<li>Box</li>
+
+
+
+<li>Dropbox</li>
+
+
+
+<li>Salesforce</li>
+
+
+
+<li>ServiceNow</li>
+
+
+
+<li>Amazon Web Services (AWS)</li>
+
+
+
+<li>Cisco Webex</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>Auto-labelling support:</strong></p>
+
+
+
+<ul class="wp-block-list">
+<li>Google Workspace</li>
+
+
+
+<li>Box</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">This distinction is important. DLP support does not automatically mean that auto-labelling is available for the same application.</p>
+
+
+
+<p class="wp-block-paragraph">The available conditions and actions will also vary by application. Depending on the service, these may include content inspection, sensitivity labelling, notifications, quarantine actions and access controls.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://mc.merill.net/message/MC1449180">Microsoft Message Centre MC1449180</a></p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>How does it work?</strong></p>
+
+
+
+<p class="wp-block-paragraph">The integration relies on Microsoft Defender for Cloud Apps connectors.</p>
+
+
+
+<p class="wp-block-paragraph">At a high level, the architecture looks like this:</p>
+
+
+
+<ol start="1" class="wp-block-list">
+<li>Connect the supported third-party application to Microsoft Defender for Cloud Apps.</li>
+
+
+
+<li>Configure the required integration and permissions.</li>
+
+
+
+<li>Create a DLP or auto-labelling policy in Microsoft Purview.</li>
+
+
+
+<li>Select the relevant non-Microsoft application as a policy location.</li>
+
+
+
+<li>Configure the conditions and actions supported by that application.</li>
+
+
+
+<li>Monitor policy activity and investigate matches.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">This means organisations can start using Purview&#8217;s classification engine and policy framework to protect supported data held outside Microsoft 365.</p>
+
+
+
+<p class="wp-block-paragraph">For example, an organisation using Google Workspace and Microsoft 365 could begin applying a more consistent approach to identifying and protecting sensitive information across both environments.</p>
+
+
+
+<p class="wp-block-paragraph">However, this is not a universal control over every third-party application or every type of activity. The capabilities are specific to supported applications and their available policy actions.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>Why does this matter?</strong></p>
+
+
+
+<p class="wp-block-paragraph">Most organisations don&#8217;t operate entirely within one technology ecosystem.</p>
+
+
+
+<p class="wp-block-paragraph">Employees may use SharePoint and OneDrive alongside Box, Google Workspace or Salesforce. Business-critical information can therefore exist across several platforms, each with its own security and compliance controls.</p>
+
+
+
+<p class="wp-block-paragraph">This creates a familiar information governance challenge:</p>
+
+
+
+<p class="wp-block-paragraph"><strong>How do you maintain consistent data protection when your information is spread across different services?</strong></p>
+
+
+
+<p class="wp-block-paragraph">Historically, organisations have often needed to configure separate controls in different platforms. That can lead to policy duplication, inconsistent classification and gaps in visibility.</p>
+
+
+
+<p class="wp-block-paragraph">Extending Purview DLP and auto-labelling to third-party applications offers an opportunity to centralise more of that governance.</p>
+
+
+
+<p class="wp-block-paragraph">There are three particularly interesting implications.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>1. Classification can extend beyond Microsoft 365</strong></p>
+
+
+
+<p class="wp-block-paragraph">Sensitivity labels are an important part of Microsoft&#8217;s information protection strategy.</p>
+
+
+
+<p class="wp-block-paragraph">Extending auto-labelling to supported third-party applications means organisations can apply classification more consistently to information stored outside Microsoft 365.</p>
+
+
+
+<p class="wp-block-paragraph">This is particularly relevant for organisations that have adopted a hybrid SaaS strategy.</p>
+
+
+
+<p class="wp-block-paragraph">However, remember that auto-labelling currently supports only Google Workspace and Box under this announcement.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>2. DLP can protect a wider range of information stores</strong></p>
+
+
+
+<p class="wp-block-paragraph">DLP is most effective when it reflects where sensitive information actually resides.</p>
+
+
+
+<p class="wp-block-paragraph">If an organisation has sensitive information in Salesforce, Dropbox or ServiceNow, protecting only its Microsoft 365 locations leaves an incomplete picture.</p>
+
+
+
+<p class="wp-block-paragraph">The new application locations provide an opportunity to extend DLP policy coverage to these services.</p>
+
+
+
+<p class="wp-block-paragraph">Administrators will need to understand which conditions and actions are supported by each connector before designing their policies.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>3. Purview becomes a broader data security control plane</strong></p>
+
+
+
+<p class="wp-block-paragraph">This is perhaps the most interesting strategic development.</p>
+
+
+
+<p class="wp-block-paragraph">Microsoft is continuing to position Purview as a central data security and compliance platform, rather than a collection of controls focused exclusively on Microsoft 365.</p>
+
+
+
+<p class="wp-block-paragraph">That doesn&#8217;t mean Defender for Cloud Apps becomes irrelevant. Its connectors remain an important part of this integration.</p>
+
+
+
+<p class="wp-block-paragraph">It does, however, create a more centralised policy management experience for supported third-party application locations.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>Important considerations for administrators</strong></p>
+
+
+
+<p class="wp-block-paragraph">Before planning an implementation, there are several things worth understanding.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>1. Existing Defender for Cloud Apps file policies</strong></p>
+
+
+
+<p class="wp-block-paragraph">Microsoft specifically warns administrators to turn off or delete existing Microsoft Defender for Cloud Apps file policies for the same non-Microsoft application locations before creating the new Purview policies.</p>
+
+
+
+<p class="wp-block-paragraph">Running both policy approaches simultaneously can result in unexpected enforcement.</p>
+
+
+
+<p class="wp-block-paragraph">This is an important migration consideration. Don&#8217;t simply recreate policies in Purview while leaving overlapping Defender for Cloud Apps file policies active.</p>
+
+
+
+<p class="wp-block-paragraph">Review your existing policies and understand which controls need to be moved.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>2. Licensing requirements</strong></p>
+
+
+
+<p class="wp-block-paragraph">Microsoft identifies the requirement for the appropriate Enterprise-tier Microsoft Purview licensing.</p>
+
+
+
+<p class="wp-block-paragraph">There is also a consumption-based cost consideration.</p>
+
+
+
+<p class="wp-block-paragraph">The capability uses the <strong>Microsoft Purview At Rest Protection pay-as-you-go meter</strong>.</p>
+
+
+
+<p class="wp-block-paragraph">For files at rest in non-Microsoft applications, the stated billing unit is:</p>
+
+
+
+<p class="wp-block-paragraph"><strong>1,000 files = 1 data asset.</strong></p>
+
+
+
+<p class="wp-block-paragraph">This means organisations need to understand their expected data volumes and potential costs before enabling the capability at scale.</p>
+
+
+
+<p class="wp-block-paragraph">Don&#8217;t assume that existing Microsoft 365 licensing automatically covers every aspect of this additional protection.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>3. Application connectors</strong></p>
+
+
+
+<p class="wp-block-paragraph">The relevant applications must be connected through Microsoft Defender for Cloud Apps.</p>
+
+
+
+<p class="wp-block-paragraph">This is a prerequisite, not an optional extra.</p>
+
+
+
+<p class="wp-block-paragraph">Administrators should review the connector configuration, permissions and supported capabilities for each application before creating policies.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>4. The rollout timeline has changed</strong></p>
+
+
+
+<p class="wp-block-paragraph">This is an important part of the latest Message Centre update.</p>
+
+
+
+<p class="wp-block-paragraph">Microsoft updated MC1449180 on <strong>8 December 2026</strong> and confirmed that it is pausing the current public preview for third-party applications.</p>
+
+
+
+<p class="wp-block-paragraph">The revised schedule is:</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td><strong>Milestone</strong></td><td><strong>Updated timeline</strong></td></tr><tr><td>New public preview begins</td><td>15 March 2027</td></tr><tr><td>Public preview expected to complete</td><td>Late March 2027</td></tr><tr><td>General availability begins</td><td>31 March 2027</td></tr><tr><td>General availability expected to complete</td><td>Early April 2027</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">During the pause, administrators cannot create new policies for third-party applications.</p>
+
+
+
+<p class="wp-block-paragraph">Existing rollout plans should therefore be adjusted to reflect the revised dates.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>What should organisations do now?</strong></p>
+
+
+
+<p class="wp-block-paragraph">There is no action required before rollout, but I would use this time to prepare.</p>
+
+
+
+<p class="wp-block-paragraph">My recommendations:</p>
+
+
+
+<ol start="1" class="wp-block-list">
+<li><strong>Identify your third-party applications.</strong> Establish whether your organisation uses Google Workspace, Box, Dropbox, Salesforce, ServiceNow, AWS or Cisco Webex.</li>
+
+
+
+<li><strong>Understand where sensitive data resides.</strong> Don&#8217;t assume that Microsoft 365 is the only place containing confidential or regulated information.</li>
+
+
+
+<li><strong>Review Defender for Cloud Apps policies.</strong> Identify existing file policies that may overlap with the new Purview capabilities.</li>
+
+
+
+<li><strong>Check licensing and costs.</strong> Review the Enterprise licensing requirements and the At Rest Protection consumption model.</li>
+
+
+
+<li><strong>Review your classification strategy.</strong> Make sure your sensitivity labels, sensitive information types and DLP rules are suitable for the information you want to protect.</li>
+
+
+
+<li><strong>Plan a controlled pilot.</strong> Start with a supported application and a limited set of data before expanding policy coverage.</li>
+</ol>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph"><strong><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f4a1.png" alt="💡" class="wp-smiley" style="height: 1em; max-height: 1em;" /> The Jim Talks takeaway</strong></p>
+
+
+
+<p class="wp-block-paragraph">This is a meaningful step towards a more consistent data protection strategy across Microsoft and non-Microsoft platforms.</p>
+
+
+
+<p class="wp-block-paragraph">But technology integration alone doesn&#8217;t deliver good information governance.</p>
+
+
+
+<p class="wp-block-paragraph">Organisations still need to understand their information, classify it appropriately, define ownership, establish protection requirements and monitor how policies are enforced.</p>
+
+
+
+<p class="wp-block-paragraph">My recommendation is to think about this as an opportunity to move towards a <strong>data-centric security model</strong>, where protection follows the information rather than being limited by the platform in which it is stored.</p>
+
+
+
+<p class="wp-block-paragraph">Purview is gradually moving in that direction.</p>
+
+
+
+<p class="wp-block-paragraph">And if your organisation uses third-party SaaS applications, this is definitely one to keep on your roadmap.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>References</strong></p>
+
+
+
+<ul class="wp-block-list">
+<li>Microsoft Message Centre: MC1449180 – Microsoft Purview: Data Loss Prevention and auto-labeling support for non-Microsoft applications.</li>
+
+
+
+<li>Microsoft 365 Roadmap: 568075.</li>
+
+
+
+<li><a href="https://learn.microsoft.com/purview/dlp-non-microsoft-connected-applications">Microsoft Learn – DLP policies for non-Microsoft connected apps</a></li>
+
+
+
+<li><a href="https://learn.microsoft.com/en-us/purview/information-protection-non-microsoft-connected-apps">Microsoft Learn – Auto-labelling for non-Microsoft connected apps</a></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://jimtalks.co.uk/2026/12/10/%f0%9f%9a%a8-microsoft-purview-is-expanding-dlp-and-auto-labelling-to-third-party-applications-what-you-need-to-know/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">480</post-id>	</item>
+		<item>
 		<title>🚨 Microsoft Purview Roadmap 582559: Stop Copilot Cowork Using Sensitive Information &#8211; Even Without Sensitivity Labels</title>
 		<link>https://jimtalks.co.uk/2026/12/04/%f0%9f%9a%a8microsoft-purview-roadmap-582559-stop-copilot-cowork-using-sensitive-information-even-without-sensitivity-labels/</link>
 					<comments>https://jimtalks.co.uk/2026/12/04/%f0%9f%9a%a8microsoft-purview-roadmap-582559-stop-copilot-cowork-using-sensitive-information-even-without-sensitivity-labels/#respond</comments>
@@ -39,8 +531,8 @@
 
 					<description><![CDATA[What if you could stop Microsoft Copilot Cowork from using sensitive information without relying on users to apply sensitivity labels first? That&#8217;s exactly what Microsoft is working towards with Microsoft 365 Roadmap ID 582559. This update introduces a new capability within Microsoft Purview Data Loss Prevention (DLP), allowing administrators to use Sensitive Information Types (SITs) [&#8230;]]]></description>
 										<content:encoded><![CDATA[
-<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/12/04/%f0%9f%9a%a8microsoft-purview-roadmap-582559-stop-copilot-cowork-using-sensitive-information-even-without-sensitivity-labels/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-1 is-layout-flex wp-block-gallery-is-layout-flex">
-<figure class="wp-block-image size-large"><img data-recalc-dims="1" fetchpriority="high" decoding="async" width="1024" height="576" data-attachment-id="467" data-permalink="https://jimtalks.co.uk/2026/12/04/%f0%9f%9a%a8microsoft-purview-roadmap-582559-stop-copilot-cowork-using-sensitive-information-even-without-sensitivity-labels/copilot-data-protection-flow/" data-orig-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Copilot-Data-Protection-Flow.png?fit=1672%2C941&amp;ssl=1" data-orig-size="1672,941" data-comments-opened="1" data-image-title="Copilot Data Protection Flow" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Copilot-Data-Protection-Flow.png?fit=1024%2C576&amp;ssl=1" data-id="467" src="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Copilot-Data-Protection-Flow.png?resize=1024%2C576&#038;ssl=1" alt="" class="wp-image-467" srcset="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Copilot-Data-Protection-Flow.png?resize=1024%2C576&amp;ssl=1 1024w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Copilot-Data-Protection-Flow.png?resize=300%2C169&amp;ssl=1 300w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Copilot-Data-Protection-Flow.png?resize=768%2C432&amp;ssl=1 768w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Copilot-Data-Protection-Flow.png?resize=1536%2C864&amp;ssl=1 1536w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Copilot-Data-Protection-Flow.png?w=1672&amp;ssl=1 1672w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
+<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/12/04/%f0%9f%9a%a8microsoft-purview-roadmap-582559-stop-copilot-cowork-using-sensitive-information-even-without-sensitivity-labels/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-2 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" decoding="async" width="1024" height="576" data-attachment-id="467" data-permalink="https://jimtalks.co.uk/2026/12/04/%f0%9f%9a%a8microsoft-purview-roadmap-582559-stop-copilot-cowork-using-sensitive-information-even-without-sensitivity-labels/copilot-data-protection-flow/" data-orig-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Copilot-Data-Protection-Flow.png?fit=1672%2C941&amp;ssl=1" data-orig-size="1672,941" data-comments-opened="1" data-image-title="Copilot Data Protection Flow" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Copilot-Data-Protection-Flow.png?fit=1024%2C576&amp;ssl=1" data-id="467" src="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Copilot-Data-Protection-Flow.png?resize=1024%2C576&#038;ssl=1" alt="" class="wp-image-467" srcset="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Copilot-Data-Protection-Flow.png?resize=1024%2C576&amp;ssl=1 1024w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Copilot-Data-Protection-Flow.png?resize=300%2C169&amp;ssl=1 300w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Copilot-Data-Protection-Flow.png?resize=768%2C432&amp;ssl=1 768w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Copilot-Data-Protection-Flow.png?resize=1536%2C864&amp;ssl=1 1536w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Copilot-Data-Protection-Flow.png?w=1672&amp;ssl=1 1672w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
 </figure>
 
 
@@ -477,7 +969,7 @@
 
 					<description><![CDATA[Power Platform monitoring is becoming more flexible &#8211; and that could be a significant improvement for organisations looking to build a more joined-up view of their environments, applications, flows and agents. Microsoft 365 Roadmap ID 581784 introduces the ability for tenant administrators to export Monitor metrics from the Power Platform admin centre or Microsoft admin [&#8230;]]]></description>
 										<content:encoded><![CDATA[
-<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/12/02/%f0%9f%9a%a8-microsoft-power-platform-roadmap-581784-export-monitor-metrics-through-an-api-or-pac-cli/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-2 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/12/02/%f0%9f%9a%a8-microsoft-power-platform-roadmap-581784-export-monitor-metrics-through-an-api-or-pac-cli/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-3 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-large"><img data-recalc-dims="1" decoding="async" width="1024" height="576" data-attachment-id="464" data-permalink="https://jimtalks.co.uk/2026/12/02/%f0%9f%9a%a8-microsoft-power-platform-roadmap-581784-export-monitor-metrics-through-an-api-or-pac-cli/power-platform-monitoring-export-pipeline/" data-orig-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Power-Platform-Monitoring-Export-Pipeline.png?fit=1672%2C941&amp;ssl=1" data-orig-size="1672,941" data-comments-opened="1" data-image-title="Power Platform Monitoring Export Pipeline" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Power-Platform-Monitoring-Export-Pipeline.png?fit=1024%2C576&amp;ssl=1" data-id="464" src="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Power-Platform-Monitoring-Export-Pipeline.png?resize=1024%2C576&#038;ssl=1" alt="" class="wp-image-464" srcset="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Power-Platform-Monitoring-Export-Pipeline.png?resize=1024%2C576&amp;ssl=1 1024w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Power-Platform-Monitoring-Export-Pipeline.png?resize=300%2C169&amp;ssl=1 300w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Power-Platform-Monitoring-Export-Pipeline.png?resize=768%2C432&amp;ssl=1 768w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Power-Platform-Monitoring-Export-Pipeline.png?resize=1536%2C864&amp;ssl=1 1536w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/12/Power-Platform-Monitoring-Export-Pipeline.png?w=1672&amp;ssl=1 1672w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
 </figure>
 
@@ -843,8 +1335,8 @@
 
 					<description><![CDATA[Microsoft Purview Roadmap ID: 581739 We spend a lot of time talking about protecting documents, emails and SharePoint sites with Microsoft Purview sensitivity labels. But what happens when that information is discussed in a Teams meeting? A meeting might be labelled Confidential, yet the recording, transcript and meeting notes become separate files stored in SharePoint [&#8230;]]]></description>
 										<content:encoded><![CDATA[
-<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/11/24/your-teams-meeting-is-labelled-are-its-recordings-and-notes/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-3 is-layout-flex wp-block-gallery-is-layout-flex">
-<figure class="wp-block-image size-large"><img data-recalc-dims="1" decoding="async" width="1024" height="683" data-attachment-id="461" data-permalink="https://jimtalks.co.uk/2026/11/24/your-teams-meeting-is-labelled-are-its-recordings-and-notes/protection-follows-meeting-information/" data-orig-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Protection-Follows-Meeting-Information.png?fit=1536%2C1024&amp;ssl=1" data-orig-size="1536,1024" data-comments-opened="1" data-image-title="Protection Follows Meeting Information" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Protection-Follows-Meeting-Information.png?fit=1024%2C683&amp;ssl=1" data-id="461" src="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Protection-Follows-Meeting-Information.png?resize=1024%2C683&#038;ssl=1" alt="" class="wp-image-461" srcset="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Protection-Follows-Meeting-Information.png?resize=1024%2C683&amp;ssl=1 1024w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Protection-Follows-Meeting-Information.png?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Protection-Follows-Meeting-Information.png?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Protection-Follows-Meeting-Information.png?w=1536&amp;ssl=1 1536w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
+<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/11/24/your-teams-meeting-is-labelled-are-its-recordings-and-notes/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-4 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="683" data-attachment-id="461" data-permalink="https://jimtalks.co.uk/2026/11/24/your-teams-meeting-is-labelled-are-its-recordings-and-notes/protection-follows-meeting-information/" data-orig-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Protection-Follows-Meeting-Information.png?fit=1536%2C1024&amp;ssl=1" data-orig-size="1536,1024" data-comments-opened="1" data-image-title="Protection Follows Meeting Information" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Protection-Follows-Meeting-Information.png?fit=1024%2C683&amp;ssl=1" data-id="461" src="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Protection-Follows-Meeting-Information.png?resize=1024%2C683&#038;ssl=1" alt="" class="wp-image-461" srcset="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Protection-Follows-Meeting-Information.png?resize=1024%2C683&amp;ssl=1 1024w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Protection-Follows-Meeting-Information.png?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Protection-Follows-Meeting-Information.png?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Protection-Follows-Meeting-Information.png?w=1536&amp;ssl=1 1536w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
 </figure>
 
 
@@ -1091,7 +1583,7 @@
 
 					<description><![CDATA[AI agents are moving beyond answering questions. They&#8217;re searching SharePoint, summarising documents, retrieving customer information, interacting with business applications, calling APIs and, increasingly, taking actions on behalf of employees. That creates a very different data governance challenge. A traditional application might allow an employee to open a document. An AI agent could potentially retrieve information [&#8230;]]]></description>
 										<content:encoded><![CDATA[
-<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/11/16/%f0%9f%94%a5-5-microsoft-purview-controls-every-organisation-should-review-before-deploying-ai-agents/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-4 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/11/16/%f0%9f%94%a5-5-microsoft-purview-controls-every-organisation-should-review-before-deploying-ai-agents/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-5 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="576" data-attachment-id="450" data-permalink="https://jimtalks.co.uk/2026/11/16/%f0%9f%94%a5-5-microsoft-purview-controls-every-organisation-should-review-before-deploying-ai-agents/ai-governance-and-security-ecosystem/" data-orig-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/AI-Governance-and-Security-Ecosystem.png?fit=1672%2C941&amp;ssl=1" data-orig-size="1672,941" data-comments-opened="1" data-image-title="AI Governance and Security Ecosystem" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/AI-Governance-and-Security-Ecosystem.png?fit=1024%2C576&amp;ssl=1" data-id="450" src="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/AI-Governance-and-Security-Ecosystem-1024x576.png?resize=1024%2C576&#038;ssl=1" alt="" class="wp-image-450" srcset="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/AI-Governance-and-Security-Ecosystem.png?resize=1024%2C576&amp;ssl=1 1024w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/AI-Governance-and-Security-Ecosystem.png?resize=300%2C169&amp;ssl=1 300w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/AI-Governance-and-Security-Ecosystem.png?resize=768%2C432&amp;ssl=1 768w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/AI-Governance-and-Security-Ecosystem.png?resize=1536%2C864&amp;ssl=1 1536w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/AI-Governance-and-Security-Ecosystem.png?w=1672&amp;ssl=1 1672w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
 </figure>
 
@@ -1681,7 +2173,7 @@
 
 					<description><![CDATA[If you manage Microsoft 365, particularly SharePoint Online and OneDrive, you&#8217;ll probably be familiar with the storage challenges that come with document version history. Versioning is incredibly useful. It allows users to recover previous versions of documents, investigate changes and restore content when something goes wrong. But there&#8217;s another side to it. In organisations with [&#8230;]]]></description>
 										<content:encoded><![CDATA[
-<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/11/06/%f0%9f%9a%a8-microsoft-purview-roadmap-575284-retention-doesnt-have-to-mean-keeping-every-file-version-forever/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-5 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/11/06/%f0%9f%9a%a8-microsoft-purview-roadmap-575284-retention-doesnt-have-to-mean-keeping-every-file-version-forever/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-6 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="576" data-attachment-id="443" data-permalink="https://jimtalks.co.uk/2026/11/06/%f0%9f%9a%a8-microsoft-purview-roadmap-575284-retention-doesnt-have-to-mean-keeping-every-file-version-forever/microsoft-purview-streamlined-storage-infographic/" data-orig-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Streamlined-Storage-Infographic.png?fit=1672%2C941&amp;ssl=1" data-orig-size="1672,941" data-comments-opened="1" data-image-title="Microsoft Purview Streamlined Storage Infographic" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Streamlined-Storage-Infographic.png?fit=1024%2C576&amp;ssl=1" data-id="443" src="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Streamlined-Storage-Infographic.png?resize=1024%2C576&#038;ssl=1" alt="" class="wp-image-443" srcset="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Streamlined-Storage-Infographic.png?resize=1024%2C576&amp;ssl=1 1024w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Streamlined-Storage-Infographic.png?resize=300%2C169&amp;ssl=1 300w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Streamlined-Storage-Infographic.png?resize=768%2C432&amp;ssl=1 768w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Streamlined-Storage-Infographic.png?resize=1536%2C864&amp;ssl=1 1536w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Streamlined-Storage-Infographic.png?w=1672&amp;ssl=1 1672w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
 </figure>
 
@@ -2149,7 +2641,7 @@
 
 					<description><![CDATA[When people talk about Microsoft Purview Insider Risk Management (IRM), the conversation often focuses on detecting suspicious user activity. Perhaps someone is downloading large volumes of files before leaving the organisation. Maybe sensitive information is being uploaded to an unauthorised cloud service, or a user is attempting to remove or downgrade sensitivity labels. But here&#8217;s [&#8230;]]]></description>
 										<content:encoded><![CDATA[
-<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/11/03/%f0%9f%a4%94-did-you-know-microsoft-purview-insider-risk-management-connects-to-more-of-microsoft-365-than-you-might-think/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-6 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/11/03/%f0%9f%a4%94-did-you-know-microsoft-purview-insider-risk-management-connects-to-more-of-microsoft-365-than-you-might-think/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-7 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="576" data-attachment-id="436" data-permalink="https://jimtalks.co.uk/2026/11/03/%f0%9f%a4%94-did-you-know-microsoft-purview-insider-risk-management-connects-to-more-of-microsoft-365-than-you-might-think/microsoft-purview-insider-risk-hub/" data-orig-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Insider-Risk-Hub.png?fit=1672%2C941&amp;ssl=1" data-orig-size="1672,941" data-comments-opened="1" data-image-title="Microsoft Purview Insider Risk Hub" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Insider-Risk-Hub.png?fit=1024%2C576&amp;ssl=1" data-id="436" src="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Insider-Risk-Hub.png?resize=1024%2C576&#038;ssl=1" alt="" class="wp-image-436" srcset="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Insider-Risk-Hub.png?resize=1024%2C576&amp;ssl=1 1024w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Insider-Risk-Hub.png?resize=300%2C169&amp;ssl=1 300w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Insider-Risk-Hub.png?resize=768%2C432&amp;ssl=1 768w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Insider-Risk-Hub.png?resize=1536%2C864&amp;ssl=1 1536w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/11/Microsoft-Purview-Insider-Risk-Hub.png?w=1672&amp;ssl=1 1672w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
 </figure>
 
@@ -2615,7 +3107,7 @@
 
 					<description><![CDATA[Microsoft Purview is continuing to improve how organisations delegate administrative responsibilities without compromising security. Roadmap ID 577187 introduces a new View-Only Device Management role for the device onboarding experience in Microsoft Purview Endpoint Data Loss Prevention (Endpoint DLP). For organisations working towards least-privilege administration, this is a small but meaningful change. The principle is simple: [&#8230;]]]></description>
 										<content:encoded><![CDATA[
-<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/10/21/%f0%9f%9a%a8-microsoft-purview-roadmap-577187-read-only-device-onboarding-access-is-coming/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-7 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/10/21/%f0%9f%9a%a8-microsoft-purview-roadmap-577187-read-only-device-onboarding-access-is-coming/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-8 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="1024" data-attachment-id="422" data-permalink="https://jimtalks.co.uk/2026/10/21/%f0%9f%9a%a8-microsoft-purview-roadmap-577187-read-only-device-onboarding-access-is-coming/read-only-device-image/" data-orig-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Read-Only-Device-image.png?fit=1254%2C1254&amp;ssl=1" data-orig-size="1254,1254" data-comments-opened="1" data-image-title="Read-Only Device image" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Read-Only-Device-image.png?fit=1024%2C1024&amp;ssl=1" data-id="422" src="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Read-Only-Device-image.png?resize=1024%2C1024&#038;ssl=1" alt="" class="wp-image-422" srcset="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Read-Only-Device-image.png?resize=1024%2C1024&amp;ssl=1 1024w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Read-Only-Device-image.png?resize=300%2C300&amp;ssl=1 300w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Read-Only-Device-image.png?resize=150%2C150&amp;ssl=1 150w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Read-Only-Device-image.png?resize=768%2C768&amp;ssl=1 768w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Read-Only-Device-image.png?w=1254&amp;ssl=1 1254w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
 </figure>
 
@@ -2909,7 +3401,7 @@
 
 					<description><![CDATA[Microsoft Purview &#124; Data Loss Prevention &#124; Administrative Units &#124; AI Governance As organisations introduce Microsoft 365 Copilot, Copilot Chat and Copilot Cowork, protecting sensitive information is only part of the challenge. Another question quickly follows: How do you let regional or departmental teams manage their own DLP policies without giving them control over the [&#8230;]]]></description>
 										<content:encoded><![CDATA[
-<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/10/19/%f0%9f%9a%a8-microsoft-purview-roadmap-575287-delegating-copilot-dlp-without-giving-away-the-keys/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-8 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/10/19/%f0%9f%9a%a8-microsoft-purview-roadmap-575287-delegating-copilot-dlp-without-giving-away-the-keys/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-9 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="683" data-attachment-id="415" data-permalink="https://jimtalks.co.uk/2026/10/19/%f0%9f%9a%a8-microsoft-purview-roadmap-575287-delegating-copilot-dlp-without-giving-away-the-keys/delegating-copilot/" data-orig-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Delegating-Copilot.png?fit=1536%2C1024&amp;ssl=1" data-orig-size="1536,1024" data-comments-opened="1" data-image-title="Delegating Copilot" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Delegating-Copilot.png?fit=1024%2C683&amp;ssl=1" data-id="415" src="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Delegating-Copilot.png?resize=1024%2C683&#038;ssl=1" alt="" class="wp-image-415" srcset="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Delegating-Copilot.png?resize=1024%2C683&amp;ssl=1 1024w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Delegating-Copilot.png?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Delegating-Copilot.png?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Delegating-Copilot.png?w=1536&amp;ssl=1 1536w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
 </figure>
 
@@ -3113,7 +3605,7 @@
 
 					<description><![CDATA[Microsoft Purview &#124; Data Loss Prevention &#124; Microsoft Entra Global Secure Access How do you protect sensitive information when users upload it to a website your organisation hasn&#8217;t explicitly identified or sanctioned? It&#8217;s a challenge for information security teams. Organisations can build detailed Data Loss Prevention (DLP) policies for known cloud applications, but users can [&#8230;]]]></description>
 										<content:encoded><![CDATA[
-<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/10/13/%f0%9f%9a%a8-microsoft-purview-roadmap-575285-extending-network-dlp-beyond-known-cloud-apps/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-9 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/10/13/%f0%9f%9a%a8-microsoft-purview-roadmap-575285-extending-network-dlp-beyond-known-cloud-apps/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-10 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="683" data-attachment-id="407" data-permalink="https://jimtalks.co.uk/2026/10/13/%f0%9f%9a%a8-microsoft-purview-roadmap-575285-extending-network-dlp-beyond-known-cloud-apps/designer-1-2/" data-orig-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Designer-1-1.png?fit=1536%2C1024&amp;ssl=1" data-orig-size="1536,1024" data-comments-opened="1" data-image-title="Designer (1)" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Designer-1-1.png?fit=1024%2C683&amp;ssl=1" data-id="407" src="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Designer-1-1.png?resize=1024%2C683&#038;ssl=1" alt="" class="wp-image-407" srcset="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Designer-1-1.png?resize=1024%2C683&amp;ssl=1 1024w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Designer-1-1.png?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Designer-1-1.png?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Designer-1-1.png?w=1536&amp;ssl=1 1536w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
 </figure>
 
@@ -3321,291 +3813,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">406</post-id>	</item>
-		<item>
-		<title>🚨 Microsoft Purview Roadmap 568217: Sensitivity Labels Are Coming to Entra Security Groups</title>
-		<link>https://jimtalks.co.uk/2026/10/09/%f0%9f%9a%a8-microsoft-purview-roadmap-568217-sensitivity-labels-are-coming-to-entra-security-groups/</link>
-					<comments>https://jimtalks.co.uk/2026/10/09/%f0%9f%9a%a8-microsoft-purview-roadmap-568217-sensitivity-labels-are-coming-to-entra-security-groups/#respond</comments>
-		
-		<dc:creator><![CDATA[JimTalksGovernance]]></dc:creator>
-		<pubDate>Fri, 09 Oct 2026 08:57:51 +0000</pubDate>
-				<category><![CDATA[Microsoft]]></category>
-		<guid isPermaLink="false">https://jimtalks.co.uk/?p=398</guid>
-
-					<description><![CDATA[Microsoft Purview is extending sensitivity labels to Microsoft Entra cloud security groups. Here&#8217;s why that matters for identity, access management and information governance. Sensitivity labels are an important part of Microsoft Purview Information Protection. They help organisations classify information and, when configured for supported workloads, apply protection and governance settings. But what happens when we [&#8230;]]]></description>
-										<content:encoded><![CDATA[
-<figure data-carousel-extra='{&quot;blog_id&quot;:1,&quot;permalink&quot;:&quot;https://jimtalks.co.uk/2026/10/09/%f0%9f%9a%a8-microsoft-purview-roadmap-568217-sensitivity-labels-are-coming-to-entra-security-groups/&quot;}'  class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-10 is-layout-flex wp-block-gallery-is-layout-flex">
-<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="683" data-attachment-id="399" data-permalink="https://jimtalks.co.uk/2026/10/09/%f0%9f%9a%a8-microsoft-purview-roadmap-568217-sensitivity-labels-are-coming-to-entra-security-groups/image-sensitivity-labels-to-security-groups/" data-orig-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Image-Sensitivity-labels-to-Security-Groups.png?fit=1536%2C1024&amp;ssl=1" data-orig-size="1536,1024" data-comments-opened="1" data-image-title="Image &amp;#8211; Sensitivity labels to Security Groups" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Image-Sensitivity-labels-to-Security-Groups.png?fit=1024%2C683&amp;ssl=1" data-id="399" src="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Image-Sensitivity-labels-to-Security-Groups.png?resize=1024%2C683&#038;ssl=1" alt="" class="wp-image-399" srcset="https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Image-Sensitivity-labels-to-Security-Groups.png?resize=1024%2C683&amp;ssl=1 1024w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Image-Sensitivity-labels-to-Security-Groups.png?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Image-Sensitivity-labels-to-Security-Groups.png?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/jimtalks.co.uk/wp-content/uploads/2026/10/Image-Sensitivity-labels-to-Security-Groups.png?w=1536&amp;ssl=1 1536w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
-</figure>
-
-
-
-<p class="wp-block-paragraph"><strong>Microsoft Purview is extending sensitivity labels to Microsoft Entra cloud security groups. Here&#8217;s why that matters for identity, access management and information governance.</strong></p>
-
-
-
-<p class="wp-block-paragraph">Sensitivity labels are an important part of Microsoft Purview Information Protection. They help organisations classify information and, when configured for supported workloads, apply protection and governance settings.</p>
-
-
-
-<p class="wp-block-paragraph">But what happens when we look beyond documents, emails, sites and Microsoft 365 groups to the security groups that help control access across our wider Microsoft environment?</p>
-
-
-
-<p class="wp-block-paragraph">That&#8217;s where <strong>Microsoft Roadmap ID 568217</strong> comes in.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>What&#8217;s changing?</strong></p>
-
-
-
-<p class="wp-block-paragraph">The roadmap item, <strong><em>Microsoft Purview: Information Protection – Sensitivity Labels for Microsoft Entra Security Groups</em>,</strong> introduces support for applying sensitivity labels to Microsoft Entra cloud security groups.</p>
-
-
-
-<p class="wp-block-paragraph">According to the current roadmap listing:</p>
-
-
-
-<ul class="wp-block-list">
-<li><strong>Roadmap ID:</strong> 568217</li>
-
-
-
-<li><strong>Status:</strong> In development</li>
-
-
-
-<li><strong>Planned release:</strong> General Availability</li>
-
-
-
-<li><strong>Expected rollout:</strong> November 2026</li>
-
-
-
-<li><strong>Cloud:</strong> Worldwide (Standard Multi-Tenant)</li>
-</ul>
-
-
-
-<p class="wp-block-paragraph">The published description says that the same labels published in the Microsoft Purview portal and configured for groups and sites will apply to cloud security groups, without requiring separate label configuration.</p>
-
-
-
-<p class="wp-block-paragraph">These dates are Microsoft&#8217;s current estimates and may change. <a href="https://mc.merill.net/message/RM568217">View the roadmap item details</a>.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>Why should governance teams care?</strong></p>
-
-
-
-<p class="wp-block-paragraph">Let&#8217;s consider a typical enterprise environment.</p>
-
-
-
-<p class="wp-block-paragraph">You might already use sensitivity labels to classify Microsoft 365 groups and control aspects of the collaboration experience. You might also use Microsoft Entra security groups to manage access to applications, resources and services.</p>
-
-
-
-<p class="wp-block-paragraph">These groups serve different purposes, but both are part of your organisation&#8217;s wider identity and governance landscape.</p>
-
-
-
-<p class="wp-block-paragraph">Extending sensitivity labels to Entra cloud security groups offers an opportunity to bring classification more consistently into that landscape.</p>
-
-
-
-<p class="wp-block-paragraph">The important point isn&#8217;t simply that another object type can be labelled. It&#8217;s how this capability could fit into a wider approach to governance.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>1. Bring classification closer to identity</strong></p>
-
-
-
-<p class="wp-block-paragraph">Information governance and identity governance are often managed by different teams, using different tools and processes.</p>
-
-
-
-<p class="wp-block-paragraph">But access to information depends on identity, group membership and permissions. Classification can help provide additional context about the sensitivity or intended use of the groups involved.</p>
-
-
-
-<p class="wp-block-paragraph">As this capability becomes available, organisations should assess how labels for security groups fit with their existing identity and information protection standards.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>2. Reduce unnecessary configuration duplication</strong></p>
-
-
-
-<p class="wp-block-paragraph">The roadmap description says that existing labels published through Purview can apply to cloud security groups without separate label configuration.</p>
-
-
-
-<p class="wp-block-paragraph">That could simplify administration by helping organisations reuse their established classification approach rather than create a separate labelling model for another group type.</p>
-
-
-
-<p class="wp-block-paragraph">However, reusing labels doesn&#8217;t remove the need to understand what each label means, where it applies and which settings are configured for it.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>3. Strengthen the connection between data and access</strong></p>
-
-
-
-<p class="wp-block-paragraph">A sensitivity label is not a replacement for access controls, group ownership reviews or identity lifecycle management.</p>
-
-
-
-<p class="wp-block-paragraph">Instead, it can form one part of a layered governance model.</p>
-
-
-
-<p class="wp-block-paragraph">Organisations should continue to ask:</p>
-
-
-
-<ul class="wp-block-list">
-<li>Who owns this group?</li>
-
-
-
-<li>What resources does it provide access to?</li>
-
-
-
-<li>Who can join, manage or modify it?</li>
-
-
-
-<li>Is the group&#8217;s purpose still valid?</li>
-
-
-
-<li>Does its classification align with the information or resources it supports?</li>
-</ul>
-
-
-
-<p class="wp-block-paragraph">The value comes from combining classification with sound identity and access management practices.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>What should organisations do now?</strong></p>
-
-
-
-<p class="wp-block-paragraph">You don&#8217;t need to wait until November to review your current approach.</p>
-
-
-
-<p class="wp-block-paragraph">I&#8217;d suggest five practical steps.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>1. Review your existing sensitivity labels</strong></p>
-
-
-
-<p class="wp-block-paragraph">Understand your label taxonomy, naming conventions, publishing policies and intended use. Make sure labels have clear, documented meanings.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>2. Inventory your Entra security groups</strong></p>
-
-
-
-<p class="wp-block-paragraph">Identify business-critical groups, privileged access groups, groups with broad membership and groups that lack clear ownership or purpose.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>3. Review ownership and membership</strong></p>
-
-
-
-<p class="wp-block-paragraph">Look for stale groups, excessive membership, orphaned ownership and access that no longer matches business requirements.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>4. Coordinate Purview and Entra governance</strong></p>
-
-
-
-<p class="wp-block-paragraph">Bring information protection, identity, security and compliance teams together to agree how classification should support the wider governance model.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>5. Validate the capability when it becomes available</strong></p>
-
-
-
-<p class="wp-block-paragraph">Confirm supported group types, licensing, prerequisites and the exact behaviour of your published labels. Test with a controlled pilot before expanding deployment.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> <strong>The bigger picture: governance cannot live in silos</strong></p>
-
-
-
-<p class="wp-block-paragraph">Organisations often treat data classification, identity management and access control as separate workstreams. In practice, they are connected.</p>
-
-
-
-<p class="wp-block-paragraph">A label can provide classification context, identity controls determine who can access resources, group ownership and lifecycle processes help ensure those controls remain appropriate over time.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>Roadmap 568217</strong> is a useful reminder that information protection is not just about the files people create, it is also about the wider environment in which information is accessed and governed.</p>
-
-
-
-<p class="wp-block-paragraph">As Microsoft continues to connect Purview and Entra capabilities, governance teams should look for opportunities to make their policies more consistent without assuming that labelling alone solves access risk.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph"><strong><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f4a1.png" alt="💡" class="wp-smiley" style="height: 1em; max-height: 1em;" /> The Jim Talks takeaway</strong></p>
-
-
-
-<p class="wp-block-paragraph">A label is only as useful as the governance process behind it. Extend classification, review access, establish ownership and keep the controls aligned with the organisation&#8217;s real requirements.</p>
-
-
-
-<p class="wp-block-paragraph">Good governance isn&#8217;t about applying more labels, it&#8217;s about making sure the right controls are in place, for the right reasons, and remain effective over time.</p>
-
-
-
-<p class="wp-block-paragraph"><em>Source:</em> <a href="https://mc.merill.net/message/RM568217"><em>Microsoft Purview Roadmap 568217 – Sensitivity Labels for Microsoft Entra Security Groups</em></a><em>. Status and dates checked 9 October 2026; rollout estimates may change.</em></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://jimtalks.co.uk/2026/10/09/%f0%9f%9a%a8-microsoft-purview-roadmap-568217-sensitivity-labels-are-coming-to-entra-security-groups/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">398</post-id>	</item>
 	</channel>
 </rss>
